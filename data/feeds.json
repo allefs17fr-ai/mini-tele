@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:16:12+00:00",
+  "generatedAt": "2026-11-29T14:19:15+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,28 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "5dhM14BMtwg",
+          "title": "T'Choupi et Doudou 👶 T'choupi ne veut pas grandir (EP. 32)",
+          "publishedAt": "2026-11-29T11:00:20+00:00",
+          "url": "https://www.youtube.com/watch?v=5dhM14BMtwg",
+          "thumbnail": "https://i2.ytimg.com/vi/5dhM14BMtwg/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
+          "id": "jObkbNzWrds",
+          "title": "Au secours, Plouf ne veut plus manger ! 🐠😢 #shorts #tchoupi #",
+          "publishedAt": "2026-11-28T15:00:04+00:00",
+          "url": "https://www.youtube.com/shorts/jObkbNzWrds",
+          "thumbnail": "https://i3.ytimg.com/vi/jObkbNzWrds/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "_vZUD0kXNdU",
           "title": "T'choupi découvre l'hiver ! ☃️❄️ | T'choupi et Doudou",
@@ -148,28 +170,6 @@
           "publishedAt": "2026-10-20T22:00:31+00:00",
           "url": "https://www.youtube.com/watch?v=5YQJH5rOL-E",
           "thumbnail": "https://i2.ytimg.com/vi/5YQJH5rOL-E/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "3hsHJHLm1nU",
-          "title": "T'Choupi : Vive la rentrée ! T'Choupi à l'école #shorts",
-          "publishedAt": "2026-10-16T22:00:10+00:00",
-          "url": "https://www.youtube.com/shorts/3hsHJHLm1nU",
-          "thumbnail": "https://i4.ytimg.com/vi/3hsHJHLm1nU/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "iQufE_nUjpw",
-          "title": "T'Choupi et Doudou 🫣 T'choupi joue à cache-cache (EP. 43) - dessin animé pour enfants #tchoupi",
-          "publishedAt": "2026-10-13T22:00:21+00:00",
-          "url": "https://www.youtube.com/watch?v=iQufE_nUjpw",
-          "thumbnail": "https://i2.ytimg.com/vi/iQufE_nUjpw/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": false,
@@ -361,6 +361,17 @@
       "error": null,
       "videos": [
         {
+          "id": "gCKL7o2urp8",
+          "title": "🍕 Quel est le plat préféré de Trotro ? 😋 I Compilation pour enfant",
+          "publishedAt": "2026-11-29T09:00:38+00:00",
+          "url": "https://www.youtube.com/watch?v=gCKL7o2urp8",
+          "thumbnail": "https://i4.ytimg.com/vi/gCKL7o2urp8/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "YiAkq7SY_ZQ",
           "title": "💕 Trotro trottine 😂 I Compilation rigolote pour enfant",
           "publishedAt": "2026-11-28T09:00:39+00:00",
@@ -509,17 +520,6 @@
           "publishedAt": "2026-10-23T08:00:25+00:00",
           "url": "https://www.youtube.com/watch?v=zRMkwqZX4mM",
           "thumbnail": "https://i3.ytimg.com/vi/zRMkwqZX4mM/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "z2o-iq7FtXA",
-          "title": "Trotro adore l'école ! 📚😍 I Compilation pour enfant",
-          "publishedAt": "2026-10-21T08:00:12+00:00",
-          "url": "https://www.youtube.com/watch?v=z2o-iq7FtXA",
-          "thumbnail": "https://i3.ytimg.com/vi/z2o-iq7FtXA/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
@@ -711,6 +711,17 @@
       "error": null,
       "videos": [
         {
+          "id": "Qycp6r-m8Os",
+          "title": "Ça y est, l’avion décolle ! 🛫 Simon | Épisodes Complets | 30m | S1+2+3+4 | Dessin animé",
+          "publishedAt": "2026-11-29T08:00:38+00:00",
+          "url": "https://www.youtube.com/watch?v=Qycp6r-m8Os",
+          "thumbnail": "https://i2.ytimg.com/vi/Qycp6r-m8Os/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "Y91FPWGifcI",
           "title": "La revanche de Super Lou | Simon | Épisode Complet S5 | Dessin animé pour enfants",
           "publishedAt": "2026-11-28T07:00:13+00:00",
@@ -861,17 +872,6 @@
           "thumbnail": "https://i1.ytimg.com/vi/Dx2R4QnBYRY/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "jrFAeKa8JT4",
-          "title": "Personne ne s’en prend à nous ! 💥 | Simon #shorts",
-          "publishedAt": "2026-11-13T15:00:31+00:00",
-          "url": "https://www.youtube.com/shorts/jrFAeKa8JT4",
-          "thumbnail": "https://i3.ytimg.com/vi/jrFAeKa8JT4/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
@@ -1420,6 +1420,17 @@
       "error": null,
       "videos": [
         {
+          "id": "hDypuJjY2MU",
+          "title": "Heidi la Petite Fille des Montagnes | Conte 3D | Dessin Animé avec  @lesptitszamis ​",
+          "publishedAt": "2026-11-28T15:00:09+00:00",
+          "url": "https://www.youtube.com/shorts/hDypuJjY2MU",
+          "thumbnail": "https://i1.ytimg.com/vi/hDypuJjY2MU/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "qWCzDPpAx2s",
           "title": "Le Cordonnier et les Elfes ✨ | Conte pour enfants | Animation et Personnages Réels",
           "publishedAt": "2026-11-27T15:00:21+00:00",
@@ -1570,17 +1581,6 @@
           "thumbnail": "https://i4.ytimg.com/vi/oA9Qhb2YV4Q/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "-9TSo2UiRq0",
-          "title": "La sorcière trouve enfin un ami 🥹🐶 #halloween #shorts",
-          "publishedAt": "2026-10-30T17:00:39+00:00",
-          "url": "https://www.youtube.com/shorts/-9TSo2UiRq0",
-          "thumbnail": "https://i2.ytimg.com/vi/-9TSo2UiRq0/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
