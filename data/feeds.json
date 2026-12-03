@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T23:56:41+00:00",
+  "generatedAt": "2026-12-03T05:07:52+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "ceiKCzEh1kk",
+          "title": "T'choupi et ses amis 🦷 La petite souris (EP.41)",
+          "publishedAt": "2026-12-02T15:00:35+00:00",
+          "url": "https://www.youtube.com/watch?v=ceiKCzEh1kk",
+          "thumbnail": "https://i4.ytimg.com/vi/ceiKCzEh1kk/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "cZVrenrxDzE",
           "title": "En selle T’choupi ! 🐎 #tchoupi #cheval #équitation #cartoon",
@@ -161,17 +172,6 @@
           "thumbnail": "https://i1.ytimg.com/vi/PisJb-3BjFM/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "_vf-2Ux8KKM",
-          "title": "T'Choupi : Vive la rentrée ! T'Choupi à l'école #shorts",
-          "publishedAt": "2026-10-23T22:00:11+00:00",
-          "url": "https://www.youtube.com/shorts/_vf-2Ux8KKM",
-          "thumbnail": "https://i4.ytimg.com/vi/_vf-2Ux8KKM/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
@@ -361,6 +361,17 @@
       "error": null,
       "videos": [
         {
+          "id": "wUIBeXLFb_s",
+          "title": "Trotro fabrique un bonhomme de neige ☃️✨ I Compilation de Noël",
+          "publishedAt": "2026-12-02T09:00:26+00:00",
+          "url": "https://www.youtube.com/watch?v=wUIBeXLFb_s",
+          "thumbnail": "https://i4.ytimg.com/vi/wUIBeXLFb_s/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "gCKL7o2urp8",
           "title": "🍕 Quel est le plat préféré de Trotro ? 😋 I Compilation pour enfant",
           "publishedAt": "2026-11-29T09:00:38+00:00",
@@ -513,17 +524,6 @@
           "likelyShort": false,
           "likelyLong": true,
           "likelyLive": false
-        },
-        {
-          "id": "zRMkwqZX4mM",
-          "title": "La pluie, c'est parfait pour l'ambiance d'Halloween ! 🌧🎃 I Compilation de Trotro pour enfant",
-          "publishedAt": "2026-10-23T08:00:25+00:00",
-          "url": "https://www.youtube.com/watch?v=zRMkwqZX4mM",
-          "thumbnail": "https://i3.ytimg.com/vi/zRMkwqZX4mM/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
         }
       ]
     },
@@ -535,6 +535,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "GrVMx2b1xYk",
+          "title": "2 HEURES 🎅 | Bluey montre son cadeau de Noël à Socks ! 🎁 | Bluey Français Chaîne Officielle",
+          "publishedAt": "2026-12-02T17:00:29+00:00",
+          "url": "https://www.youtube.com/watch?v=GrVMx2b1xYk",
+          "thumbnail": "https://i4.ytimg.com/vi/GrVMx2b1xYk/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "aqu6-dA2cr8",
           "title": "EN DIRECT🔴 : Bluey et Bingo font de l'exercice avec papa!﻿ 💙 🏃 | Bluey Français Chaîne Officielle",
@@ -688,17 +699,6 @@
           "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
-        },
-        {
-          "id": "v4zx7bWN2RY",
-          "title": "🔴VIVRE: Bluey et Bingo débarrassent Bandit de ses poux!🪳🤢 | Bluey Français Chaîne Officielle",
-          "publishedAt": "2026-10-18T16:44:41+00:00",
-          "url": "https://www.youtube.com/watch?v=v4zx7bWN2RY",
-          "thumbnail": "https://i3.ytimg.com/vi/v4zx7bWN2RY/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": true
         }
       ]
     },
@@ -710,6 +710,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "AHMYDnmkJnY",
+          "title": "Vive les jeux à la plage ! 🏖️ Simon | Épisodes Complets | 30m | S3 | Dessin animé",
+          "publishedAt": "2026-12-02T16:30:04+00:00",
+          "url": "https://www.youtube.com/watch?v=AHMYDnmkJnY",
+          "thumbnail": "https://i2.ytimg.com/vi/AHMYDnmkJnY/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "CLORp69gmJ8",
           "title": "C'est bientôt noël | Simon | Épisode Complet S3 | Dessin animé pour enfants",
@@ -863,17 +874,6 @@
           "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
-        },
-        {
-          "id": "fVFn2r9x3wg",
-          "title": "Le plus grand circuit de train ! 🚂 Simon | Épisodes Complets | 45m | S2 | Dessin animé",
-          "publishedAt": "2026-11-15T07:00:13+00:00",
-          "url": "https://www.youtube.com/watch?v=fVFn2r9x3wg",
-          "thumbnail": "https://i3.ytimg.com/vi/fVFn2r9x3wg/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
         }
       ]
     },
@@ -885,6 +885,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "lvpm-6_aGyg",
+          "title": "Bing et Sula sont dans la boutique de Paula aujourd'hui ! | Bing Français",
+          "publishedAt": "2026-12-02T16:00:16+00:00",
+          "url": "https://www.youtube.com/watch?v=lvpm-6_aGyg",
+          "thumbnail": "https://i1.ytimg.com/vi/lvpm-6_aGyg/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "Wa5C3R4JzVk",
           "title": "Bing Français Épisodes Complets | 5x Épisodes | Bing Français",
@@ -1037,17 +1048,6 @@
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "JTcRbkYC-GA",
-          "title": "Bing Français Épisodes Complets | 10x Épisodes | Bing Français",
-          "publishedAt": "2026-10-10T08:00:14+00:00",
-          "url": "https://www.youtube.com/watch?v=JTcRbkYC-GA",
-          "thumbnail": "https://i3.ytimg.com/vi/JTcRbkYC-GA/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
           "likelyLive": false
         }
       ]
