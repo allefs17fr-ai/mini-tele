@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T05:07:52+00:00",
+  "generatedAt": "2026-12-04T05:59:47+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "YRcSS8OCaPo",
+          "title": "Le sirop magique pour aller mieux ! 🍯💊#tchoupi #cartoon #shorts",
+          "publishedAt": "2026-12-03T15:00:12+00:00",
+          "url": "https://www.youtube.com/shorts/YRcSS8OCaPo",
+          "thumbnail": "https://i2.ytimg.com/vi/YRcSS8OCaPo/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "ceiKCzEh1kk",
           "title": "T'choupi et ses amis 🦷 La petite souris (EP.41)",
@@ -161,17 +172,6 @@
           "thumbnail": "https://i2.ytimg.com/vi/IAN_kwmkY3Q/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "PisJb-3BjFM",
-          "title": "T'choupi à l'école 🐇 A la poursuite du lapin (S02E52) - dessin animé - épisode en entier #tchoupi",
-          "publishedAt": "2026-10-27T23:00:27+00:00",
-          "url": "https://www.youtube.com/watch?v=PisJb-3BjFM",
-          "thumbnail": "https://i1.ytimg.com/vi/PisJb-3BjFM/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
         }
@@ -711,6 +711,17 @@
       "error": null,
       "videos": [
         {
+          "id": "mR5oR8PbdF4",
+          "title": "✨ Simon Superlapin vous donne rendez-vous à Paris ! 💛 #shorts",
+          "publishedAt": "2026-12-03T16:30:17+00:00",
+          "url": "https://www.youtube.com/shorts/mR5oR8PbdF4",
+          "thumbnail": "https://i2.ytimg.com/vi/mR5oR8PbdF4/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "AHMYDnmkJnY",
           "title": "Vive les jeux à la plage ! 🏖️ Simon | Épisodes Complets | 30m | S3 | Dessin animé",
           "publishedAt": "2026-12-02T16:30:04+00:00",
@@ -786,17 +797,6 @@
           "likelyShort": false,
           "likelyLong": true,
           "likelyLive": false
-        },
-        {
-          "id": "wiwRy5bsEhI",
-          "title": "🔴 Petites bêtises et grandes aventures avec Simon et Gaspard ! Live | Episodes entiers",
-          "publishedAt": "2026-11-24T10:24:53+00:00",
-          "url": "https://www.youtube.com/watch?v=wiwRy5bsEhI",
-          "thumbnail": "https://i4.ytimg.com/vi/wiwRy5bsEhI/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": true
         },
         {
           "id": "ASEjHBatN5U",
@@ -1420,6 +1420,17 @@
       "error": null,
       "videos": [
         {
+          "id": "o8K8BO5omFc",
+          "title": "Heidi la Petite Fille des Montagnes | Conte 3D | Dessin Animé avec  @lesptitszamis ​",
+          "publishedAt": "2026-12-03T15:00:32+00:00",
+          "url": "https://www.youtube.com/shorts/o8K8BO5omFc",
+          "thumbnail": "https://i4.ytimg.com/vi/o8K8BO5omFc/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "qbQn9AW-xbc",
           "title": "Heidi la Petite Fille des Montagnes | Conte 3D | Dessin Animé avec  @lesptitszamis ​",
           "publishedAt": "2026-12-01T15:00:28+00:00",
@@ -1570,17 +1581,6 @@
           "thumbnail": "https://i3.ytimg.com/vi/ZQTpC3hq6Bk/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "c0-4adBTI_I",
-          "title": "🎵 TOP 10 COMPTINES POUR ENFANTS | Chansons Éducatives pour Apprendre en Chantant",
-          "publishedAt": "2026-11-07T18:31:32+00:00",
-          "url": "https://www.youtube.com/watch?v=c0-4adBTI_I",
-          "thumbnail": "https://i4.ytimg.com/vi/c0-4adBTI_I/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
         }
