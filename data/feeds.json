@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T05:59:47+00:00",
+  "generatedAt": "2026-12-05T14:26:11+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "FRTbe_S2jjk",
+          "title": "Prends soin de toi, T'choupi 🥹🩹 | Compilation T'choupi à l'école",
+          "publishedAt": "2026-12-04T15:00:14+00:00",
+          "url": "https://www.youtube.com/watch?v=FRTbe_S2jjk",
+          "thumbnail": "https://i3.ytimg.com/vi/FRTbe_S2jjk/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "YRcSS8OCaPo",
           "title": "Le sirop magique pour aller mieux ! 🍯💊#tchoupi #cartoon #shorts",
@@ -163,17 +174,6 @@
           "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
-        },
-        {
-          "id": "IAN_kwmkY3Q",
-          "title": "T'Choupi : Vive la rentrée ! T'Choupi à l'école #shorts",
-          "publishedAt": "2026-10-30T23:00:37+00:00",
-          "url": "https://www.youtube.com/shorts/IAN_kwmkY3Q",
-          "thumbnail": "https://i2.ytimg.com/vi/IAN_kwmkY3Q/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
         }
       ]
     },
@@ -185,6 +185,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "sjjSJZTYiIA",
+          "title": "✨ Petit Ours Brun joue dans la neige pour Noël ! ❄️ | Dessin animé pour enfant",
+          "publishedAt": "2026-12-05T09:00:15+00:00",
+          "url": "https://www.youtube.com/watch?v=sjjSJZTYiIA",
+          "thumbnail": "https://i4.ytimg.com/vi/sjjSJZTYiIA/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "HiDq_Cwe-Sc",
           "title": "Petit Ours Brun adore son papa ❤️ | Compilation adorable pour enfant",
@@ -338,17 +349,6 @@
           "likelyShort": false,
           "likelyLong": true,
           "likelyLive": false
-        },
-        {
-          "id": "XXdowjf-jk4",
-          "title": "❄️ Petit Ours Brun fait un bonhomme de neige ❄️ #shorts #PetitOursBrun #dessinanime",
-          "publishedAt": "2026-09-18T08:00:14+00:00",
-          "url": "https://www.youtube.com/shorts/XXdowjf-jk4",
-          "thumbnail": "https://i1.ytimg.com/vi/XXdowjf-jk4/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
         }
       ]
     },
@@ -360,6 +360,28 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "FrdqeJNL3j4",
+          "title": "🔴 Passe le week-end avec Trotro ! ⭐️ Épisodes EN DIRECT",
+          "publishedAt": "2026-12-04T09:22:18+00:00",
+          "url": "https://www.youtube.com/watch?v=FrdqeJNL3j4",
+          "thumbnail": "https://i3.ytimg.com/vi/FrdqeJNL3j4/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": true
+        },
+        {
+          "id": "aUdFpbjizgk",
+          "title": "❄️ Trotro profite de la neige pour Noël ! 🎄 I Compilation toute douce pour enfant",
+          "publishedAt": "2026-12-04T09:00:18+00:00",
+          "url": "https://www.youtube.com/watch?v=aUdFpbjizgk",
+          "thumbnail": "https://i2.ytimg.com/vi/aUdFpbjizgk/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "wUIBeXLFb_s",
           "title": "Trotro fabrique un bonhomme de neige ☃️✨ I Compilation de Noël",
@@ -498,28 +520,6 @@
           "publishedAt": "2026-10-30T09:00:37+00:00",
           "url": "https://www.youtube.com/watch?v=1XAq09zMKj4",
           "thumbnail": "https://i2.ytimg.com/vi/1XAq09zMKj4/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "XzAat2wR6Kw",
-          "title": "Qui de Trotro ou ses amis aura le meilleur déguisement d'Halloween ? 👻 🎃",
-          "publishedAt": "2026-10-28T09:00:37+00:00",
-          "url": "https://www.youtube.com/watch?v=XzAat2wR6Kw",
-          "thumbnail": "https://i1.ytimg.com/vi/XzAat2wR6Kw/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "XEeAdqpoUfM",
-          "title": "Trotro veut plein de bonbons pour Halloween ! 🍬😋 I Compilation pour enfant",
-          "publishedAt": "2026-10-25T09:00:33+00:00",
-          "url": "https://www.youtube.com/watch?v=XEeAdqpoUfM",
-          "thumbnail": "https://i1.ytimg.com/vi/XEeAdqpoUfM/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
@@ -711,6 +711,39 @@
       "error": null,
       "videos": [
         {
+          "id": "ZoN_c5ohmpM",
+          "title": "La perle de la sirène | Simon | Épisode Complet S5 | Dessin animé pour enfants",
+          "publishedAt": "2026-12-05T07:00:40+00:00",
+          "url": "https://www.youtube.com/watch?v=ZoN_c5ohmpM",
+          "thumbnail": "https://i3.ytimg.com/vi/ZoN_c5ohmpM/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
+          "id": "bw-ySIjCXcs",
+          "title": "On a retrouvé Elvis ! 🐶 | Simon #shorts",
+          "publishedAt": "2026-12-04T15:00:37+00:00",
+          "url": "https://www.youtube.com/shorts/bw-ySIjCXcs",
+          "thumbnail": "https://i3.ytimg.com/vi/bw-ySIjCXcs/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
+          "id": "rRiHCEwWPyY",
+          "title": "Pourquoi les étoiles pleurent ? ⭐ Simon | Épisodes Complets | 45m | S4+5 | Dessin animé",
+          "publishedAt": "2026-12-04T15:00:19+00:00",
+          "url": "https://www.youtube.com/watch?v=rRiHCEwWPyY",
+          "thumbnail": "https://i3.ytimg.com/vi/rRiHCEwWPyY/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "mR5oR8PbdF4",
           "title": "✨ Simon Superlapin vous donne rendez-vous à Paris ! 💛 #shorts",
           "publishedAt": "2026-12-03T16:30:17+00:00",
@@ -841,39 +874,6 @@
           "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
-        },
-        {
-          "id": "d8hAf8M73iI",
-          "title": "Oh non, mon pneu est tout dégonflé ! 🚲 Simon | Épisodes Complets | 45m | S1+2+3+4 | Dessin animé",
-          "publishedAt": "2026-11-20T09:00:05+00:00",
-          "url": "https://www.youtube.com/watch?v=d8hAf8M73iI",
-          "thumbnail": "https://i1.ytimg.com/vi/d8hAf8M73iI/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "1uXDgUW2Y-M",
-          "title": "Lou à la recherche de la sirène ! 🧜‍♀️ Simon | Épisodes Complets | 30m | S5 | Dessin animé",
-          "publishedAt": "2026-11-18T07:00:24+00:00",
-          "url": "https://www.youtube.com/watch?v=1uXDgUW2Y-M",
-          "thumbnail": "https://i2.ytimg.com/vi/1uXDgUW2Y-M/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "z8O6agYvZt0",
-          "title": "La nuit dans la cabane | Simon | Épisode Complet S1 | Dessin animé pour enfants",
-          "publishedAt": "2026-11-17T15:00:36+00:00",
-          "url": "https://www.youtube.com/watch?v=z8O6agYvZt0",
-          "thumbnail": "https://i3.ytimg.com/vi/z8O6agYvZt0/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
         }
       ]
     },
@@ -885,6 +885,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "t6JIlCTFaYM",
+          "title": "Bing Français Épisodes Complets | 10x Épisodes | Bing Français",
+          "publishedAt": "2026-12-05T09:00:17+00:00",
+          "url": "https://www.youtube.com/watch?v=t6JIlCTFaYM",
+          "thumbnail": "https://i1.ytimg.com/vi/t6JIlCTFaYM/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "lvpm-6_aGyg",
           "title": "Bing et Sula sont dans la boutique de Paula aujourd'hui ! | Bing Français",
@@ -1038,17 +1049,6 @@
           "likelyShort": false,
           "likelyLong": true,
           "likelyLive": false
-        },
-        {
-          "id": "DShqsvgBFoI",
-          "title": "Bing et Sula trouvent un ballon canard coincé dans un arbre au parc ! | Bing Français",
-          "publishedAt": "2026-10-14T15:00:05+00:00",
-          "url": "https://www.youtube.com/watch?v=DShqsvgBFoI",
-          "thumbnail": "https://i1.ytimg.com/vi/DShqsvgBFoI/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
         }
       ]
     },
@@ -1060,6 +1060,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "k0wWLUmL0to",
+          "title": "Alexa et mon livre - Gefühle in drei – Sentiments en trois – Feelings in Three",
+          "publishedAt": "2026-12-04T17:58:44+00:00",
+          "url": "https://www.youtube.com/watch?v=k0wWLUmL0to",
+          "thumbnail": "https://i4.ytimg.com/vi/k0wWLUmL0to/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "mLhLJSEzZMc",
           "title": "Lo Polidoro & Nigel Broderick - Avec le temps (Léo Ferré)",
@@ -1209,17 +1220,6 @@
           "publishedAt": "2021-07-09T11:39:23+00:00",
           "url": "https://www.youtube.com/watch?v=bwQG2oNXGVk",
           "thumbnail": "https://i3.ytimg.com/vi/bwQG2oNXGVk/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "nOWlYO73cKI",
-          "title": "Lo Polidoro and Nigel Broderick- Where Everybody knows Your Name (Cheers Theme)",
-          "publishedAt": "2021-06-12T13:29:56+00:00",
-          "url": "https://www.youtube.com/watch?v=nOWlYO73cKI",
-          "thumbnail": "https://i3.ytimg.com/vi/nOWlYO73cKI/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": false,
@@ -1420,6 +1420,17 @@
       "error": null,
       "videos": [
         {
+          "id": "Uqb9EFn_hCY",
+          "title": "CENDRILLON 👑 | Conte de Fées pour Enfants | Animation avec Personnages Réels",
+          "publishedAt": "2026-12-04T19:04:32+00:00",
+          "url": "https://www.youtube.com/watch?v=Uqb9EFn_hCY",
+          "thumbnail": "https://i2.ytimg.com/vi/Uqb9EFn_hCY/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "o8K8BO5omFc",
           "title": "Heidi la Petite Fille des Montagnes | Conte 3D | Dessin Animé avec  @lesptitszamis ​",
           "publishedAt": "2026-12-03T15:00:32+00:00",
@@ -1568,17 +1579,6 @@
           "publishedAt": "2026-11-10T16:15:36+00:00",
           "url": "https://www.youtube.com/shorts/1fK5-KFsUHU",
           "thumbnail": "https://i2.ytimg.com/vi/1fK5-KFsUHU/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "ZQTpC3hq6Bk",
-          "title": "C'est ton anniversaire ! 🎉 Gâteau et cadeaux !",
-          "publishedAt": "2026-11-08T16:15:13+00:00",
-          "url": "https://www.youtube.com/shorts/ZQTpC3hq6Bk",
-          "thumbnail": "https://i3.ytimg.com/vi/ZQTpC3hq6Bk/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": true,
           "likelyLong": false,
