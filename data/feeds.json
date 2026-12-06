@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T14:26:11+00:00",
+  "generatedAt": "2026-12-06T14:28:13+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,28 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "npBmkVfeBGs",
+          "title": "T'Choupi et Doudou 🐘 T'choupi au zoo (EP. 33)",
+          "publishedAt": "2026-12-06T09:00:26+00:00",
+          "url": "https://www.youtube.com/watch?v=npBmkVfeBGs",
+          "thumbnail": "https://i3.ytimg.com/vi/npBmkVfeBGs/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
+          "id": "d6_7onjkl8M",
+          "title": "Atelier Pâtisserie : Un Délicieux Gâteau au Chocolat pour le Week-End ! 🍫🍰",
+          "publishedAt": "2026-12-05T15:00:26+00:00",
+          "url": "https://www.youtube.com/shorts/d6_7onjkl8M",
+          "thumbnail": "https://i1.ytimg.com/vi/d6_7onjkl8M/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "FRTbe_S2jjk",
           "title": "Prends soin de toi, T'choupi 🥹🩹 | Compilation T'choupi à l'école",
@@ -148,28 +170,6 @@
           "publishedAt": "2026-11-11T15:00:36+00:00",
           "url": "https://www.youtube.com/watch?v=JsI3oITj-8E",
           "thumbnail": "https://i3.ytimg.com/vi/JsI3oITj-8E/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "RZuQvGNixYY",
-          "title": "T'Choupi à l'école #shorts",
-          "publishedAt": "2026-11-06T23:00:19+00:00",
-          "url": "https://www.youtube.com/shorts/RZuQvGNixYY",
-          "thumbnail": "https://i3.ytimg.com/vi/RZuQvGNixYY/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "4Yrq5XefTEE",
-          "title": "T'choupi à l'école 📷 Le jour de la photo de classe (EP.26)  - dessin animé pour enfants #tchoupi",
-          "publishedAt": "2026-11-03T23:00:04+00:00",
-          "url": "https://www.youtube.com/watch?v=4Yrq5XefTEE",
-          "thumbnail": "https://i1.ytimg.com/vi/4Yrq5XefTEE/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": false,
@@ -361,6 +361,17 @@
       "error": null,
       "videos": [
         {
+          "id": "CRO1TsZjLrQ",
+          "title": "🎄 Trotro veut le plus beau de sapins pour Noël ! 🎁 I Compilation toute douce pour enfant",
+          "publishedAt": "2026-12-06T09:00:25+00:00",
+          "url": "https://www.youtube.com/watch?v=CRO1TsZjLrQ",
+          "thumbnail": "https://i4.ytimg.com/vi/CRO1TsZjLrQ/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "FrdqeJNL3j4",
           "title": "🔴 Passe le week-end avec Trotro ! ⭐️ Épisodes EN DIRECT",
           "publishedAt": "2026-12-04T09:22:18+00:00",
@@ -513,17 +524,6 @@
           "likelyShort": false,
           "likelyLong": true,
           "likelyLive": false
-        },
-        {
-          "id": "1XAq09zMKj4",
-          "title": "Trotro devient un petit monstre pour Halloween 😈🎃 I Compilation pour enfant",
-          "publishedAt": "2026-10-30T09:00:37+00:00",
-          "url": "https://www.youtube.com/watch?v=1XAq09zMKj4",
-          "thumbnail": "https://i2.ytimg.com/vi/1XAq09zMKj4/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
         }
       ]
     },
@@ -535,6 +535,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "DyHEC6VNdbk",
+          "title": "Un Noël très BLUEY ! 🎄💙 | Compilation de Noël de 80 minutes | Bluey Français Chaîne Officielle",
+          "publishedAt": "2026-12-05T16:00:36+00:00",
+          "url": "https://www.youtube.com/watch?v=DyHEC6VNdbk",
+          "thumbnail": "https://i1.ytimg.com/vi/DyHEC6VNdbk/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "GrVMx2b1xYk",
           "title": "2 HEURES 🎅 | Bluey montre son cadeau de Noël à Socks ! 🎁 | Bluey Français Chaîne Officielle",
@@ -688,17 +699,6 @@
           "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
-        },
-        {
-          "id": "wAPreKzvezY",
-          "title": "Browny Bear mène l'enquête sur Bluey!🕵️‍♀️🎃🐻 | Bluey Français Chaîne Officielle",
-          "publishedAt": "2026-10-23T15:00:08+00:00",
-          "url": "https://www.youtube.com/watch?v=wAPreKzvezY",
-          "thumbnail": "https://i4.ytimg.com/vi/wAPreKzvezY/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
         }
       ]
     },
@@ -710,6 +710,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "0pSTlRXmmE0",
+          "title": "J’ai trouvé une locomotive ! 🚂 Simon | Épisodes Complets | 30m | S3 | Dessin animé",
+          "publishedAt": "2026-12-06T08:00:14+00:00",
+          "url": "https://www.youtube.com/watch?v=0pSTlRXmmE0",
+          "thumbnail": "https://i1.ytimg.com/vi/0pSTlRXmmE0/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "ZoN_c5ohmpM",
           "title": "La perle de la sirène | Simon | Épisode Complet S5 | Dessin animé pour enfants",
@@ -861,17 +872,6 @@
           "thumbnail": "https://i2.ytimg.com/vi/IKc_TOqbqcQ/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "FG4aP00D07M",
-          "title": "C'est de ta faute ! 😤 | Simon #shorts",
-          "publishedAt": "2026-11-20T15:00:08+00:00",
-          "url": "https://www.youtube.com/shorts/FG4aP00D07M",
-          "thumbnail": "https://i3.ytimg.com/vi/FG4aP00D07M/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
