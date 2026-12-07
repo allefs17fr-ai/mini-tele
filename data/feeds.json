@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T14:28:13+00:00",
+  "generatedAt": "2026-12-07T17:06:54+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -372,17 +372,6 @@
           "likelyLive": false
         },
         {
-          "id": "FrdqeJNL3j4",
-          "title": "🔴 Passe le week-end avec Trotro ! ⭐️ Épisodes EN DIRECT",
-          "publishedAt": "2026-12-04T09:22:18+00:00",
-          "url": "https://www.youtube.com/watch?v=FrdqeJNL3j4",
-          "thumbnail": "https://i3.ytimg.com/vi/FrdqeJNL3j4/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": true
-        },
-        {
           "id": "aUdFpbjizgk",
           "title": "❄️ Trotro profite de la neige pour Noël ! 🎄 I Compilation toute douce pour enfant",
           "publishedAt": "2026-12-04T09:00:18+00:00",
@@ -524,6 +513,17 @@
           "likelyShort": false,
           "likelyLong": true,
           "likelyLive": false
+        },
+        {
+          "id": "1XAq09zMKj4",
+          "title": "Trotro devient un petit monstre pour Halloween 😈🎃 I Compilation pour enfant",
+          "publishedAt": "2026-10-30T09:00:37+00:00",
+          "url": "https://www.youtube.com/watch?v=1XAq09zMKj4",
+          "thumbnail": "https://i2.ytimg.com/vi/1XAq09zMKj4/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
         }
       ]
     },
@@ -535,6 +535,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "j4YbAUK08OI",
+          "title": "🔴EN DIRECT : Bluey fait semblant d'être coiffeuse! 💇‍♀️😆 | Bluey Français Chaîne Officielle",
+          "publishedAt": "2026-12-06T19:06:25+00:00",
+          "url": "https://www.youtube.com/watch?v=j4YbAUK08OI",
+          "thumbnail": "https://i3.ytimg.com/vi/j4YbAUK08OI/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": true
+        },
         {
           "id": "DyHEC6VNdbk",
           "title": "Un Noël très BLUEY ! 🎄💙 | Compilation de Noël de 80 minutes | Bluey Français Chaîne Officielle",
@@ -563,17 +574,6 @@
           "publishedAt": "2026-12-01T16:38:32+00:00",
           "url": "https://www.youtube.com/watch?v=aqu6-dA2cr8",
           "thumbnail": "https://i2.ytimg.com/vi/aqu6-dA2cr8/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": true
-        },
-        {
-          "id": "j4YbAUK08OI",
-          "title": "🔴EN DIRECT : Bluey fait semblant d'être coiffeuse! 💇‍♀️😆 | Bluey Français Chaîne Officielle",
-          "publishedAt": "2026-12-01T12:07:51+00:00",
-          "url": "https://www.youtube.com/watch?v=j4YbAUK08OI",
-          "thumbnail": "https://i3.ytimg.com/vi/j4YbAUK08OI/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": false,
