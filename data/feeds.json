@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T17:06:54+00:00",
+  "generatedAt": "2026-12-08T16:47:53+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "wxExXUZcdbM",
+          "title": "T'choupi et le collage magique avec Doudou ! ✂️ #tchoupi #shorts",
+          "publishedAt": "2026-12-08T15:00:38+00:00",
+          "url": "https://www.youtube.com/shorts/wxExXUZcdbM",
+          "thumbnail": "https://i4.ytimg.com/vi/wxExXUZcdbM/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "npBmkVfeBGs",
           "title": "T'Choupi et Doudou 🐘 T'choupi au zoo (EP. 33)",
@@ -161,17 +172,6 @@
           "thumbnail": "https://i4.ytimg.com/vi/oUN5XwaLy1A/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "JsI3oITj-8E",
-          "title": "T'Choupi et Doudou 🎹 T'choupi musicien (EP. 31) - dessin animé pour enfants #tchoupi",
-          "publishedAt": "2026-11-11T15:00:36+00:00",
-          "url": "https://www.youtube.com/watch?v=JsI3oITj-8E",
-          "thumbnail": "https://i3.ytimg.com/vi/JsI3oITj-8E/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
         }
@@ -711,6 +711,28 @@
       "error": null,
       "videos": [
         {
+          "id": "DyJpJS4Tvwg",
+          "title": "Chut, il faut faire dodo | Simon | Épisode Complet S3 | Dessin animé pour enfants",
+          "publishedAt": "2026-12-08T15:00:34+00:00",
+          "url": "https://www.youtube.com/watch?v=DyJpJS4Tvwg",
+          "thumbnail": "https://i1.ytimg.com/vi/DyJpJS4Tvwg/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
+          "id": "RvcVgl8xZf8",
+          "title": "🔴 Petites bêtises et grandes aventures avec Simon et Gaspard ! Live | Episodes entiers",
+          "publishedAt": "2026-12-08T10:46:33+00:00",
+          "url": "https://www.youtube.com/watch?v=RvcVgl8xZf8",
+          "thumbnail": "https://i3.ytimg.com/vi/RvcVgl8xZf8/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": true
+        },
+        {
           "id": "0pSTlRXmmE0",
           "title": "J’ai trouvé une locomotive ! 🚂 Simon | Épisodes Complets | 30m | S3 | Dessin animé",
           "publishedAt": "2026-12-06T08:00:14+00:00",
@@ -851,28 +873,6 @@
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "anN3tHEuNSc",
-          "title": "Pas touche à mes gâteaux ! 🍪 Simon | Épisodes Complets | 30m | S5 | Dessin animé",
-          "publishedAt": "2026-11-22T08:00:13+00:00",
-          "url": "https://www.youtube.com/watch?v=anN3tHEuNSc",
-          "thumbnail": "https://i2.ytimg.com/vi/anN3tHEuNSc/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "IKc_TOqbqcQ",
-          "title": "Je vais le dire à Mamie | Simon | Épisode Complet S5 | Dessin animé pour enfants",
-          "publishedAt": "2026-11-21T07:00:28+00:00",
-          "url": "https://www.youtube.com/watch?v=IKc_TOqbqcQ",
-          "thumbnail": "https://i2.ytimg.com/vi/IKc_TOqbqcQ/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
           "likelyLive": false
         }
       ]
