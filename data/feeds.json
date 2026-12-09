@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T16:47:53+00:00",
+  "generatedAt": "2026-12-09T19:01:34+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "vZ8tS_fP2oI",
+          "title": "T'choupi à l'école 🕺 La danse de T'choupi (EP.02) | Comptine pour enfants",
+          "publishedAt": "2026-12-09T15:00:23+00:00",
+          "url": "https://www.youtube.com/watch?v=vZ8tS_fP2oI",
+          "thumbnail": "https://i3.ytimg.com/vi/vZ8tS_fP2oI/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "wxExXUZcdbM",
           "title": "T'choupi et le collage magique avec Doudou ! ✂️ #tchoupi #shorts",
@@ -161,17 +172,6 @@
           "thumbnail": "https://i2.ytimg.com/vi/Q6EroFqxoeg/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "oUN5XwaLy1A",
-          "title": "T'Choupi à l'école #shorts",
-          "publishedAt": "2026-11-13T23:00:24+00:00",
-          "url": "https://www.youtube.com/shorts/oUN5XwaLy1A",
-          "thumbnail": "https://i4.ytimg.com/vi/oUN5XwaLy1A/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
@@ -361,6 +361,17 @@
       "error": null,
       "videos": [
         {
+          "id": "0W2GxYuemU4",
+          "title": "🎁 Quels sont les cadeaux de Noël de Trotro ? ✨ I Compilation pour enfant",
+          "publishedAt": "2026-12-09T09:00:16+00:00",
+          "url": "https://www.youtube.com/watch?v=0W2GxYuemU4",
+          "thumbnail": "https://i1.ytimg.com/vi/0W2GxYuemU4/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "CRO1TsZjLrQ",
           "title": "🎄 Trotro veut le plus beau de sapins pour Noël ! 🎁 I Compilation toute douce pour enfant",
           "publishedAt": "2026-12-06T09:00:25+00:00",
@@ -513,17 +524,6 @@
           "likelyShort": false,
           "likelyLong": true,
           "likelyLive": false
-        },
-        {
-          "id": "1XAq09zMKj4",
-          "title": "Trotro devient un petit monstre pour Halloween 😈🎃 I Compilation pour enfant",
-          "publishedAt": "2026-10-30T09:00:37+00:00",
-          "url": "https://www.youtube.com/watch?v=1XAq09zMKj4",
-          "thumbnail": "https://i2.ytimg.com/vi/1XAq09zMKj4/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
         }
       ]
     },
@@ -535,6 +535,28 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "ZG1siQux5D8",
+          "title": "1 HEURE 💙 | Bluey et Indy passent du temps au marché ! 😄 🛍️ | Bluey Français Chaîne Officielle",
+          "publishedAt": "2026-12-09T17:00:35+00:00",
+          "url": "https://www.youtube.com/watch?v=ZG1siQux5D8",
+          "thumbnail": "https://i3.ytimg.com/vi/ZG1siQux5D8/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
+          "id": "wwqzWqDQEEI",
+          "title": "Épisode Complet 💙 | Bluey et Bingo font de la magie !﻿ 🪄✨ | Bluey Français Chaîne Officielle",
+          "publishedAt": "2026-12-08T17:00:09+00:00",
+          "url": "https://www.youtube.com/watch?v=wwqzWqDQEEI",
+          "thumbnail": "https://i4.ytimg.com/vi/wwqzWqDQEEI/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "j4YbAUK08OI",
           "title": "🔴EN DIRECT : Bluey fait semblant d'être coiffeuse! 💇‍♀️😆 | Bluey Français Chaîne Officielle",
@@ -677,28 +699,6 @@
           "likelyShort": false,
           "likelyLong": false,
           "likelyLive": true
-        },
-        {
-          "id": "lW8J_bRHAfE",
-          "title": "Joyeux Halloween!💙🦇🎃 | Bluey Français Chaîne Officielle",
-          "publishedAt": "2026-10-30T16:00:17+00:00",
-          "url": "https://www.youtube.com/watch?v=lW8J_bRHAfE",
-          "thumbnail": "https://i1.ytimg.com/vi/lW8J_bRHAfE/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "aiextdyPeRg",
-          "title": "Il y a deux Blueys ?!💙👯‍♀️😂 | Bluey Français Chaîne Officielle",
-          "publishedAt": "2026-10-25T15:00:38+00:00",
-          "url": "https://www.youtube.com/watch?v=aiextdyPeRg",
-          "thumbnail": "https://i2.ytimg.com/vi/aiextdyPeRg/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
         }
       ]
     },
@@ -710,6 +710,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "lR-9larTb5g",
+          "title": "On a perdu la clé ! 🔑 Simon | Épisodes Complets | 45m | S4+5 | Dessin animé",
+          "publishedAt": "2026-12-09T08:00:29+00:00",
+          "url": "https://www.youtube.com/watch?v=lR-9larTb5g",
+          "thumbnail": "https://i1.ytimg.com/vi/lR-9larTb5g/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "DyJpJS4Tvwg",
           "title": "Chut, il faut faire dodo | Simon | Épisode Complet S3 | Dessin animé pour enfants",
@@ -863,17 +874,6 @@
           "likelyShort": false,
           "likelyLong": true,
           "likelyLive": false
-        },
-        {
-          "id": "ASEjHBatN5U",
-          "title": "Oh non, je veux pas aller à l’hôpital ! 🏥 Simon | Épisodes Complets | 45m | S1+2+3+4 | Dessin animé",
-          "publishedAt": "2026-11-24T09:00:21+00:00",
-          "url": "https://www.youtube.com/watch?v=ASEjHBatN5U",
-          "thumbnail": "https://i2.ytimg.com/vi/ASEjHBatN5U/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
         }
       ]
     },
@@ -885,6 +885,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "DjphZZTa_Ns",
+          "title": "Bing joue avec un nouveau ballon orange ! | Bing Français",
+          "publishedAt": "2026-12-09T16:00:15+00:00",
+          "url": "https://www.youtube.com/watch?v=DjphZZTa_Ns",
+          "thumbnail": "https://i1.ytimg.com/vi/DjphZZTa_Ns/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "t6JIlCTFaYM",
           "title": "Bing Français Épisodes Complets | 10x Épisodes | Bing Français",
@@ -1037,17 +1048,6 @@
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "EnSLT3Pe2yk",
-          "title": "Bing Français Épisodes Complets | 5x Épisodes | Bing Français",
-          "publishedAt": "2026-10-17T08:00:33+00:00",
-          "url": "https://www.youtube.com/watch?v=EnSLT3Pe2yk",
-          "thumbnail": "https://i2.ytimg.com/vi/EnSLT3Pe2yk/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
           "likelyLive": false
         }
       ]
