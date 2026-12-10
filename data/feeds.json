@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T19:01:34+00:00",
+  "generatedAt": "2026-12-10T20:56:59+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "2SrBU3XmBlE",
+          "title": "🚨 T'choupi et l'exercice d'évacuation à l'école ! #tchoupi #shorts",
+          "publishedAt": "2026-12-10T15:00:39+00:00",
+          "url": "https://www.youtube.com/shorts/2SrBU3XmBlE",
+          "thumbnail": "https://i3.ytimg.com/vi/2SrBU3XmBlE/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "vZ8tS_fP2oI",
           "title": "T'choupi à l'école 🕺 La danse de T'choupi (EP.02) | Comptine pour enfants",
@@ -161,17 +172,6 @@
           "thumbnail": "https://i4.ytimg.com/vi/SF9i8g5yJP0/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "Q6EroFqxoeg",
-          "title": "T'choupi et ses amis 📞Le jeu du téléphone (EP.39) - dessin animé pour enfants #tchoupi",
-          "publishedAt": "2026-11-18T15:00:15+00:00",
-          "url": "https://www.youtube.com/watch?v=Q6EroFqxoeg",
-          "thumbnail": "https://i2.ytimg.com/vi/Q6EroFqxoeg/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
         }
