@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T20:56:59+00:00",
+  "generatedAt": "2026-12-11T22:01:02+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "7vlmM_qphB8",
+          "title": "T'choupi prépare le sapin de Noël de l'école 🎄 - Compilation T'choupi à l'école",
+          "publishedAt": "2026-12-11T15:00:09+00:00",
+          "url": "https://www.youtube.com/watch?v=7vlmM_qphB8",
+          "thumbnail": "https://i4.ytimg.com/vi/7vlmM_qphB8/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "2SrBU3XmBlE",
           "title": "🚨 T'choupi et l'exercice d'évacuation à l'école ! #tchoupi #shorts",
@@ -161,17 +172,6 @@
           "thumbnail": "https://i2.ytimg.com/vi/EDOHzIuL6AE/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "SF9i8g5yJP0",
-          "title": "T'choupi part à la chasse aux trésors de l'automne ! 🍂🐌 #shorts #tchoupi #automne",
-          "publishedAt": "2026-11-24T15:00:00+00:00",
-          "url": "https://www.youtube.com/shorts/SF9i8g5yJP0",
-          "thumbnail": "https://i4.ytimg.com/vi/SF9i8g5yJP0/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
@@ -361,6 +361,17 @@
       "error": null,
       "videos": [
         {
+          "id": "rnvDwkWHTI8",
+          "title": "🐦‍⬛ Trotro fabrique un abri à oiseau 🩵 I Compilation pour enfant I 1 heure",
+          "publishedAt": "2026-12-11T09:00:35+00:00",
+          "url": "https://www.youtube.com/watch?v=rnvDwkWHTI8",
+          "thumbnail": "https://i3.ytimg.com/vi/rnvDwkWHTI8/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "0W2GxYuemU4",
           "title": "🎁 Quels sont les cadeaux de Noël de Trotro ? ✨ I Compilation pour enfant",
           "publishedAt": "2026-12-09T09:00:16+00:00",
@@ -513,17 +524,6 @@
           "likelyShort": false,
           "likelyLong": true,
           "likelyLive": false
-        },
-        {
-          "id": "Lq6liSLBWJo",
-          "title": "Trotro est le meilleur danseur ! 🕺🎶 I Compilation pour enfant",
-          "publishedAt": "2026-11-04T09:00:17+00:00",
-          "url": "https://www.youtube.com/watch?v=Lq6liSLBWJo",
-          "thumbnail": "https://i1.ytimg.com/vi/Lq6liSLBWJo/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
         }
       ]
     },
@@ -535,6 +535,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "ESaR4GCZeKg",
+          "title": "2 HEURES 😇 | Bluey et Bingo font semblant d'avoir un hôtel ! 🏨  | Bluey Français Chaîne Officielle",
+          "publishedAt": "2026-12-11T17:00:39+00:00",
+          "url": "https://www.youtube.com/watch?v=ESaR4GCZeKg",
+          "thumbnail": "https://i2.ytimg.com/vi/ESaR4GCZeKg/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "ZG1siQux5D8",
           "title": "1 HEURE 💙 | Bluey et Indy passent du temps au marché ! 😄 🛍️ | Bluey Français Chaîne Officielle",
@@ -688,17 +699,6 @@
           "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
-        },
-        {
-          "id": "dSvKAif5e6c",
-          "title": "🔴VIVRE: Des jeux créatifs avec Bluey et ses amis! 💭💙| Bluey Français Chaîne Officielle",
-          "publishedAt": "2026-11-05T05:41:18+00:00",
-          "url": "https://www.youtube.com/watch?v=dSvKAif5e6c",
-          "thumbnail": "https://i1.ytimg.com/vi/dSvKAif5e6c/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": true
         }
       ]
     },
@@ -710,6 +710,28 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "rs9K1F4LRGs",
+          "title": "C’est un vrai monstre ! 😱 #shorts",
+          "publishedAt": "2026-12-11T15:00:12+00:00",
+          "url": "https://www.youtube.com/shorts/rs9K1F4LRGs",
+          "thumbnail": "https://i3.ytimg.com/vi/rs9K1F4LRGs/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
+          "id": "_SFyr-RIyvA",
+          "title": "J’arrive pas à dormir ! 😴 Simon | Épisodes Complets | 30m | S3 | Dessin animé",
+          "publishedAt": "2026-12-11T15:00:04+00:00",
+          "url": "https://www.youtube.com/watch?v=_SFyr-RIyvA",
+          "thumbnail": "https://i4.ytimg.com/vi/_SFyr-RIyvA/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "lR-9larTb5g",
           "title": "On a perdu la clé ! 🔑 Simon | Épisodes Complets | 45m | S4+5 | Dessin animé",
@@ -851,28 +873,6 @@
           "durationSeconds": null,
           "likelyShort": true,
           "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "dvRZ22S4CI8",
-          "title": "Joyeux anniversaire ! 🎂 | Toutes les meilleures chansons de Simon",
-          "publishedAt": "2026-11-27T09:00:19+00:00",
-          "url": "https://www.youtube.com/watch?v=dvRZ22S4CI8",
-          "thumbnail": "https://i1.ytimg.com/vi/dvRZ22S4CI8/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "yHtklcM5hhI",
-          "title": "Promis, on ne se dispute plus ! 🤞 Simon | Épisodes Complets | 30m | S5 | Dessin animé",
-          "publishedAt": "2026-11-25T08:00:39+00:00",
-          "url": "https://www.youtube.com/watch?v=yHtklcM5hhI",
-          "thumbnail": "https://i2.ytimg.com/vi/yHtklcM5hhI/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
           "likelyLive": false
         }
       ]
