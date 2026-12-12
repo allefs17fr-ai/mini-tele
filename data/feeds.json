@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T22:01:02+00:00",
+  "generatedAt": "2026-12-12T20:48:29+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "YUn1MyCVREs",
+          "title": "🚨 T'choupi et l'exercice d'évacuation mouvementé ! #tchoupi #shorts",
+          "publishedAt": "2026-12-12T15:15:31+00:00",
+          "url": "https://www.youtube.com/shorts/YUn1MyCVREs",
+          "thumbnail": "https://i2.ytimg.com/vi/YUn1MyCVREs/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "7vlmM_qphB8",
           "title": "T'choupi prépare le sapin de Noël de l'école 🎄 - Compilation T'choupi à l'école",
@@ -163,17 +174,6 @@
           "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
-        },
-        {
-          "id": "EDOHzIuL6AE",
-          "title": "T'choupi et ses amis 👑 Qui Perd, Gagne (EP.47)",
-          "publishedAt": "2026-11-25T15:00:36+00:00",
-          "url": "https://www.youtube.com/watch?v=EDOHzIuL6AE",
-          "thumbnail": "https://i2.ytimg.com/vi/EDOHzIuL6AE/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
         }
       ]
     },
@@ -185,6 +185,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "PMcTh0DMqb8",
+          "title": "🎄 Petit Ours Brun fête Noël avec sa famille ! ❤️ | Dessin animé pour enfant",
+          "publishedAt": "2026-12-12T09:00:31+00:00",
+          "url": "https://www.youtube.com/watch?v=PMcTh0DMqb8",
+          "thumbnail": "https://i1.ytimg.com/vi/PMcTh0DMqb8/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "sjjSJZTYiIA",
           "title": "✨ Petit Ours Brun joue dans la neige pour Noël ! ❄️ | Dessin animé pour enfant",
@@ -337,17 +348,6 @@
           "durationSeconds": null,
           "likelyShort": true,
           "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "4iSznljb3jU",
-          "title": "Compilation d'épisodes tout doux de Petit Ours Brun 💕",
-          "publishedAt": "2026-09-19T08:00:04+00:00",
-          "url": "https://www.youtube.com/watch?v=4iSznljb3jU",
-          "thumbnail": "https://i1.ytimg.com/vi/4iSznljb3jU/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
           "likelyLive": false
         }
       ]
@@ -711,6 +711,17 @@
       "error": null,
       "videos": [
         {
+          "id": "yrWjEfn2jOc",
+          "title": "Les super héros pompiers | Simon | Épisode Complet S5 | Dessin animé pour enfants",
+          "publishedAt": "2026-12-12T07:00:05+00:00",
+          "url": "https://www.youtube.com/watch?v=yrWjEfn2jOc",
+          "thumbnail": "https://i2.ytimg.com/vi/yrWjEfn2jOc/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "rs9K1F4LRGs",
           "title": "C’est un vrai monstre ! 😱 #shorts",
           "publishedAt": "2026-12-11T15:00:12+00:00",
@@ -753,17 +764,6 @@
           "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
-        },
-        {
-          "id": "RvcVgl8xZf8",
-          "title": "🔴 Petites bêtises et grandes aventures avec Simon et Gaspard ! Live | Episodes entiers",
-          "publishedAt": "2026-12-08T10:46:33+00:00",
-          "url": "https://www.youtube.com/watch?v=RvcVgl8xZf8",
-          "thumbnail": "https://i3.ytimg.com/vi/RvcVgl8xZf8/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": true
         },
         {
           "id": "0pSTlRXmmE0",
@@ -885,6 +885,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "_HnWeHjiSJE",
+          "title": "Bing Français Épisodes Complets | 5x Épisodes | Bing Français",
+          "publishedAt": "2026-12-12T09:00:25+00:00",
+          "url": "https://www.youtube.com/watch?v=_HnWeHjiSJE",
+          "thumbnail": "https://i4.ytimg.com/vi/_HnWeHjiSJE/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "DjphZZTa_Ns",
           "title": "Bing joue avec un nouveau ballon orange ! | Bing Français",
@@ -1037,17 +1048,6 @@
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "fmjw1asnbhc",
-          "title": "Aujourd'hui, Bing joue avec Coco et Charlie et ils sont en train de danser ! | Bing Français",
-          "publishedAt": "2026-10-21T15:00:12+00:00",
-          "url": "https://www.youtube.com/watch?v=fmjw1asnbhc",
-          "thumbnail": "https://i3.ytimg.com/vi/fmjw1asnbhc/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
           "likelyLive": false
         }
       ]
@@ -1420,6 +1420,17 @@
       "error": null,
       "videos": [
         {
+          "id": "385MMSOKuW4",
+          "title": "🎄 L’Arbre de Noël + Le Petit Bonhomme en Pain d’Épice | 2 Contes pour Enfants",
+          "publishedAt": "2026-12-12T16:48:44+00:00",
+          "url": "https://www.youtube.com/watch?v=385MMSOKuW4",
+          "thumbnail": "https://i4.ytimg.com/vi/385MMSOKuW4/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "Uqb9EFn_hCY",
           "title": "CENDRILLON 👑 | Conte de Fées pour Enfants | Animation avec Personnages Réels",
           "publishedAt": "2026-12-04T19:04:32+00:00",
@@ -1568,17 +1579,6 @@
           "publishedAt": "2026-11-12T15:15:02+00:00",
           "url": "https://www.youtube.com/shorts/6YGgii4Hc_w",
           "thumbnail": "https://i3.ytimg.com/vi/6YGgii4Hc_w/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "1fK5-KFsUHU",
-          "title": "Danse et saute en l'air, c'est ton anniversaire !",
-          "publishedAt": "2026-11-10T16:15:36+00:00",
-          "url": "https://www.youtube.com/shorts/1fK5-KFsUHU",
-          "thumbnail": "https://i2.ytimg.com/vi/1fK5-KFsUHU/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": true,
           "likelyLong": false,
