@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T20:48:29+00:00",
+  "generatedAt": "2026-12-13T19:58:59+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "79W2E84_fVw",
+          "title": "T'choupi à l'école 🐱 À la queue-leu-leu (EP.03) | Apprendre les animaux avec T'choupi",
+          "publishedAt": "2026-12-13T15:00:30+00:00",
+          "url": "https://www.youtube.com/watch?v=79W2E84_fVw",
+          "thumbnail": "https://i4.ytimg.com/vi/79W2E84_fVw/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "YUn1MyCVREs",
           "title": "🚨 T'choupi et l'exercice d'évacuation mouvementé ! #tchoupi #shorts",
@@ -161,17 +172,6 @@
           "thumbnail": "https://i4.ytimg.com/vi/_vZUD0kXNdU/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "8M1Aj4xFERU",
-          "title": "T'Choupi à l'école #shorts",
-          "publishedAt": "2026-11-26T15:00:37+00:00",
-          "url": "https://www.youtube.com/shorts/8M1Aj4xFERU",
-          "thumbnail": "https://i1.ytimg.com/vi/8M1Aj4xFERU/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
@@ -361,6 +361,17 @@
       "error": null,
       "videos": [
         {
+          "id": "bGbk0QSADBg",
+          "title": "🎉 MÉGA COMPILATION DE 2 HEURES DE TROTRO !",
+          "publishedAt": "2026-12-13T09:00:37+00:00",
+          "url": "https://www.youtube.com/watch?v=bGbk0QSADBg",
+          "thumbnail": "https://i3.ytimg.com/vi/bGbk0QSADBg/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "rnvDwkWHTI8",
           "title": "🐦‍⬛ Trotro fabrique un abri à oiseau 🩵 I Compilation pour enfant I 1 heure",
           "publishedAt": "2026-12-11T09:00:35+00:00",
@@ -509,17 +520,6 @@
           "publishedAt": "2026-11-08T09:00:28+00:00",
           "url": "https://www.youtube.com/watch?v=2uzU-FWBC7I",
           "thumbnail": "https://i3.ytimg.com/vi/2uzU-FWBC7I/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "q9i-Apm1LPI",
-          "title": "Trotro et le petit nid d'oiseau 🪺🥰 I Compilation pour enfant",
-          "publishedAt": "2026-11-06T09:00:03+00:00",
-          "url": "https://www.youtube.com/watch?v=q9i-Apm1LPI",
-          "thumbnail": "https://i2.ytimg.com/vi/q9i-Apm1LPI/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
@@ -711,6 +711,17 @@
       "error": null,
       "videos": [
         {
+          "id": "zaVPTXr_wlM",
+          "title": "Simon et Ferdinand veulent sauver l’escargot | Simon | Épisodes Complets | 45m | S1+2+3+4",
+          "publishedAt": "2026-12-13T08:00:37+00:00",
+          "url": "https://www.youtube.com/watch?v=zaVPTXr_wlM",
+          "thumbnail": "https://i3.ytimg.com/vi/zaVPTXr_wlM/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "yrWjEfn2jOc",
           "title": "Les super héros pompiers | Simon | Épisode Complet S5 | Dessin animé pour enfants",
           "publishedAt": "2026-12-12T07:00:05+00:00",
@@ -861,17 +872,6 @@
           "thumbnail": "https://i2.ytimg.com/vi/Y91FPWGifcI/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "e3PdhyoOUwA",
-          "title": "C’est mon petit frère le champion ! 🏆 | Simon #shorts",
-          "publishedAt": "2026-11-27T15:00:00+00:00",
-          "url": "https://www.youtube.com/shorts/e3PdhyoOUwA",
-          "thumbnail": "https://i2.ytimg.com/vi/e3PdhyoOUwA/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
@@ -1420,6 +1420,17 @@
       "error": null,
       "videos": [
         {
+          "id": "LyNEHvvNcTQ",
+          "title": "Le Petit Bonhomme en Pain d'épices | Conte | Dessin Animé",
+          "publishedAt": "2026-12-13T16:00:07+00:00",
+          "url": "https://www.youtube.com/shorts/LyNEHvvNcTQ",
+          "thumbnail": "https://i1.ytimg.com/vi/LyNEHvvNcTQ/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "385MMSOKuW4",
           "title": "🎄 L’Arbre de Noël + Le Petit Bonhomme en Pain d’Épice | 2 Contes pour Enfants",
           "publishedAt": "2026-12-12T16:48:44+00:00",
@@ -1570,17 +1581,6 @@
           "thumbnail": "https://i2.ytimg.com/vi/AVhgc7PD9Mo/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "6YGgii4Hc_w",
-          "title": "Brosse tes dents pour un sourire éclatant ! 😁",
-          "publishedAt": "2026-11-12T15:15:02+00:00",
-          "url": "https://www.youtube.com/shorts/6YGgii4Hc_w",
-          "thumbnail": "https://i3.ytimg.com/vi/6YGgii4Hc_w/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
