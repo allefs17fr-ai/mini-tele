@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T19:58:59+00:00",
+  "generatedAt": "2026-12-14T22:47:28+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -361,6 +361,17 @@
       "error": null,
       "videos": [
         {
+          "id": "g8F8WxjCyvE",
+          "title": "🔴 L'Âne Trotro EN DIRECT ! ⭐️ Épisodes complets",
+          "publishedAt": "2026-12-14T14:18:54+00:00",
+          "url": "https://www.youtube.com/watch?v=g8F8WxjCyvE",
+          "thumbnail": "https://i4.ytimg.com/vi/g8F8WxjCyvE/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": true
+        },
+        {
           "id": "bGbk0QSADBg",
           "title": "🎉 MÉGA COMPILATION DE 2 HEURES DE TROTRO !",
           "publishedAt": "2026-12-13T09:00:37+00:00",
@@ -509,17 +520,6 @@
           "publishedAt": "2026-11-11T09:00:08+00:00",
           "url": "https://www.youtube.com/watch?v=MDDc-3JT4Mk",
           "thumbnail": "https://i2.ytimg.com/vi/MDDc-3JT4Mk/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "2uzU-FWBC7I",
-          "title": "Trotro est amoureux ! 😍 I Compilation pour enfant I 30 minutes",
-          "publishedAt": "2026-11-08T09:00:28+00:00",
-          "url": "https://www.youtube.com/watch?v=2uzU-FWBC7I",
-          "thumbnail": "https://i3.ytimg.com/vi/2uzU-FWBC7I/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
@@ -1420,6 +1420,17 @@
       "error": null,
       "videos": [
         {
+          "id": "UmsQ1uvzYCE",
+          "title": "Le Petit Bonhomme en Pain d'épices | Conte | Dessin Animé",
+          "publishedAt": "2026-12-14T17:00:19+00:00",
+          "url": "https://www.youtube.com/shorts/UmsQ1uvzYCE",
+          "thumbnail": "https://i2.ytimg.com/vi/UmsQ1uvzYCE/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "LyNEHvvNcTQ",
           "title": "Le Petit Bonhomme en Pain d'épices | Conte | Dessin Animé",
           "publishedAt": "2026-12-13T16:00:07+00:00",
@@ -1570,17 +1581,6 @@
           "thumbnail": "https://i1.ytimg.com/vi/TbF5YbKD3lo/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "AVhgc7PD9Mo",
-          "title": "4 CONTES POUR ENFANTS 3D | Heidi, Boucle d’Or, Chaussons Rouges + Le Pêcheur",
-          "publishedAt": "2026-11-13T00:00:27+00:00",
-          "url": "https://www.youtube.com/watch?v=AVhgc7PD9Mo",
-          "thumbnail": "https://i2.ytimg.com/vi/AVhgc7PD9Mo/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
         }
