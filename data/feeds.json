@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T01:16:49+00:00",
+  "generatedAt": "2026-12-16T16:01:31+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "3blnqdQgBsU",
+          "title": "T'choupi et Doudou 🌧️ Sous La Pluie (EP.02)",
+          "publishedAt": "2026-12-16T15:00:37+00:00",
+          "url": "https://www.youtube.com/watch?v=3blnqdQgBsU",
+          "thumbnail": "https://i4.ytimg.com/vi/3blnqdQgBsU/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "-hzTvV5uhm8",
           "title": "T'choupi et l'inspecteur : une journée pour bien se tenir ! 👩🏫 #tchoupi #shorts",
@@ -161,17 +172,6 @@
           "thumbnail": "https://i2.ytimg.com/vi/5dhM14BMtwg/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "jObkbNzWrds",
-          "title": "Au secours, Plouf ne veut plus manger ! 🐠😢 #shorts #tchoupi #",
-          "publishedAt": "2026-11-28T15:00:04+00:00",
-          "url": "https://www.youtube.com/shorts/jObkbNzWrds",
-          "thumbnail": "https://i3.ytimg.com/vi/jObkbNzWrds/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
@@ -361,6 +361,17 @@
       "error": null,
       "videos": [
         {
+          "id": "mBYCBR_uFek",
+          "title": "Trotro et la pluie ! ☔️🩵 - Compilation pour enfants",
+          "publishedAt": "2026-12-16T09:00:19+00:00",
+          "url": "https://www.youtube.com/watch?v=mBYCBR_uFek",
+          "thumbnail": "https://i2.ytimg.com/vi/mBYCBR_uFek/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "g8F8WxjCyvE",
           "title": "🔴 L'Âne Trotro EN DIRECT ! ⭐️ Épisodes complets",
           "publishedAt": "2026-12-14T14:18:54+00:00",
@@ -509,17 +520,6 @@
           "publishedAt": "2026-11-13T09:00:10+00:00",
           "url": "https://www.youtube.com/watch?v=yzZOOjBuYwA",
           "thumbnail": "https://i2.ytimg.com/vi/yzZOOjBuYwA/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "MDDc-3JT4Mk",
-          "title": "Trotro fait trop de bruit, chut ! 🤫 I Compilation pour enfant I 1 heure",
-          "publishedAt": "2026-11-11T09:00:08+00:00",
-          "url": "https://www.youtube.com/watch?v=MDDc-3JT4Mk",
-          "thumbnail": "https://i2.ytimg.com/vi/MDDc-3JT4Mk/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
@@ -711,6 +711,17 @@
       "error": null,
       "videos": [
         {
+          "id": "BFSCH_hC7JY",
+          "title": "C'est le meilleur Noël ! 🎄 Simon | Épisodes Complets | 30m | S3 | Dessin animé",
+          "publishedAt": "2026-12-16T08:30:30+00:00",
+          "url": "https://www.youtube.com/watch?v=BFSCH_hC7JY",
+          "thumbnail": "https://i3.ytimg.com/vi/BFSCH_hC7JY/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "_U6j71B1Xf4",
           "title": "Coco le perroquet | Simon | Épisode Complet S3 | Dessin animé pour enfants",
           "publishedAt": "2026-12-15T15:00:27+00:00",
@@ -863,17 +874,6 @@
           "likelyShort": false,
           "likelyLong": true,
           "likelyLive": false
-        },
-        {
-          "id": "CLORp69gmJ8",
-          "title": "C'est bientôt noël | Simon | Épisode Complet S3 | Dessin animé pour enfants",
-          "publishedAt": "2026-12-01T15:00:21+00:00",
-          "url": "https://www.youtube.com/watch?v=CLORp69gmJ8",
-          "thumbnail": "https://i4.ytimg.com/vi/CLORp69gmJ8/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
         }
       ]
     },
@@ -885,6 +885,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "ZmuN0rvqw4Q",
+          "title": "Bouh!, Les bottes à grelot et encore un peu | Bing Français",
+          "publishedAt": "2026-12-16T16:00:00+00:00",
+          "url": "https://www.youtube.com/watch?v=ZmuN0rvqw4Q",
+          "thumbnail": "https://i3.ytimg.com/vi/ZmuN0rvqw4Q/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "_HnWeHjiSJE",
           "title": "Bing Français Épisodes Complets | 5x Épisodes | Bing Français",
@@ -1037,17 +1048,6 @@
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "eEMsjgqc-yQ",
-          "title": "Bing Français Épisodes Complets | 10x Épisodes | Bing Français",
-          "publishedAt": "2026-10-24T08:00:34+00:00",
-          "url": "https://www.youtube.com/watch?v=eEMsjgqc-yQ",
-          "thumbnail": "https://i2.ytimg.com/vi/eEMsjgqc-yQ/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
           "likelyLive": false
         }
       ]
