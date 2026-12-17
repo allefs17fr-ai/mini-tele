@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:01:31+00:00",
+  "generatedAt": "2026-12-17T11:43:36+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -733,17 +733,6 @@
           "likelyLive": false
         },
         {
-          "id": "eNE_60qXa5w",
-          "title": "🔴 Petites bêtises et grandes aventures avec Simon et Gaspard ! Live | Episodes entiers",
-          "publishedAt": "2026-12-15T09:39:58+00:00",
-          "url": "https://www.youtube.com/watch?v=eNE_60qXa5w",
-          "thumbnail": "https://i2.ytimg.com/vi/eNE_60qXa5w/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": true
-        },
-        {
           "id": "zaVPTXr_wlM",
           "title": "Simon et Ferdinand veulent sauver l’escargot | Simon | Épisodes Complets | 45m | S1+2+3+4",
           "publishedAt": "2026-12-13T08:00:37+00:00",
@@ -873,6 +862,17 @@
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
+          "likelyLive": false
+        },
+        {
+          "id": "CLORp69gmJ8",
+          "title": "C'est bientôt noël | Simon | Épisode Complet S3 | Dessin animé pour enfants",
+          "publishedAt": "2026-12-01T15:00:21+00:00",
+          "url": "https://www.youtube.com/watch?v=CLORp69gmJ8",
+          "thumbnail": "https://i4.ytimg.com/vi/CLORp69gmJ8/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
           "likelyLive": false
         }
       ]
@@ -1420,6 +1420,17 @@
       "error": null,
       "videos": [
         {
+          "id": "w21FJlhxOfM",
+          "title": "Le Petit Bonhomme en Pain d'épices | Conte | Dessin Animé",
+          "publishedAt": "2026-12-16T16:00:12+00:00",
+          "url": "https://www.youtube.com/shorts/w21FJlhxOfM",
+          "thumbnail": "https://i4.ytimg.com/vi/w21FJlhxOfM/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "QOkXKYFrG3w",
           "title": "Le Petit Bonhomme en Pain d'épices | Conte | Dessin Animé",
           "publishedAt": "2026-12-15T16:00:31+00:00",
@@ -1568,17 +1579,6 @@
           "publishedAt": "2026-11-18T16:45:18+00:00",
           "url": "https://www.youtube.com/shorts/7lTY3EX4zt0",
           "thumbnail": "https://i4.ytimg.com/vi/7lTY3EX4zt0/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "_6WRqcq93PY",
-          "title": "Cours vite aux Toilettes, lave tes mains et va jouer ! 💧",
-          "publishedAt": "2026-11-15T16:00:17+00:00",
-          "url": "https://www.youtube.com/shorts/_6WRqcq93PY",
-          "thumbnail": "https://i4.ytimg.com/vi/_6WRqcq93PY/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": true,
           "likelyLong": false,
