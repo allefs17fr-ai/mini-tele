@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T11:43:36+00:00",
+  "generatedAt": "2026-12-18T11:24:19+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "4_ZFp1EtGIc",
+          "title": "T'choupi et le spectacle de la classe - Une répétition pleine de surprises ! 🎭 #tchoupi #shorts",
+          "publishedAt": "2026-12-17T15:00:25+00:00",
+          "url": "https://www.youtube.com/shorts/4_ZFp1EtGIc",
+          "thumbnail": "https://i1.ytimg.com/vi/4_ZFp1EtGIc/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "3blnqdQgBsU",
           "title": "T'choupi et Doudou 🌧️ Sous La Pluie (EP.02)",
@@ -161,17 +172,6 @@
           "thumbnail": "https://i4.ytimg.com/vi/cZVrenrxDzE/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "5dhM14BMtwg",
-          "title": "T'Choupi et Doudou 👶 T'choupi ne veut pas grandir (EP. 32)",
-          "publishedAt": "2026-11-29T11:00:20+00:00",
-          "url": "https://www.youtube.com/watch?v=5dhM14BMtwg",
-          "thumbnail": "https://i2.ytimg.com/vi/5dhM14BMtwg/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
         }
@@ -361,6 +361,17 @@
       "error": null,
       "videos": [
         {
+          "id": "daMnRA-9edc",
+          "title": "Trotro et le sac porte-bonheur 🍀✨ I Compilation pour enfant I 1 heure",
+          "publishedAt": "2026-12-18T09:00:22+00:00",
+          "url": "https://www.youtube.com/watch?v=daMnRA-9edc",
+          "thumbnail": "https://i1.ytimg.com/vi/daMnRA-9edc/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "mBYCBR_uFek",
           "title": "Trotro et la pluie ! ☔️🩵 - Compilation pour enfants",
           "publishedAt": "2026-12-16T09:00:19+00:00",
@@ -509,17 +520,6 @@
           "publishedAt": "2026-11-15T09:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=yWTbZdJtjQQ",
           "thumbnail": "https://i2.ytimg.com/vi/yWTbZdJtjQQ/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "yzZOOjBuYwA",
-          "title": "🎶 Trotro se découvre une passion pour la musique 🤩 I Compilation pour enfant I 1 heure",
-          "publishedAt": "2026-11-13T09:00:10+00:00",
-          "url": "https://www.youtube.com/watch?v=yzZOOjBuYwA",
-          "thumbnail": "https://i2.ytimg.com/vi/yzZOOjBuYwA/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
@@ -1420,6 +1420,17 @@
       "error": null,
       "videos": [
         {
+          "id": "ah6NwLtBzAs",
+          "title": "Le Petit Bonhomme en Pain d'épices | Conte | Dessin Animé",
+          "publishedAt": "2026-12-17T16:15:39+00:00",
+          "url": "https://www.youtube.com/shorts/ah6NwLtBzAs",
+          "thumbnail": "https://i2.ytimg.com/vi/ah6NwLtBzAs/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "w21FJlhxOfM",
           "title": "Le Petit Bonhomme en Pain d'épices | Conte | Dessin Animé",
           "publishedAt": "2026-12-16T16:00:12+00:00",
@@ -1570,17 +1581,6 @@
           "thumbnail": "https://i2.ytimg.com/vi/9LUF770d3A8/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "7lTY3EX4zt0",
-          "title": "Jette les ordures, nettoie tes jouets pour un monde propre !",
-          "publishedAt": "2026-11-18T16:45:18+00:00",
-          "url": "https://www.youtube.com/shorts/7lTY3EX4zt0",
-          "thumbnail": "https://i4.ytimg.com/vi/7lTY3EX4zt0/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
