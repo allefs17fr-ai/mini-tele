@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T11:24:19+00:00",
+  "generatedAt": "2026-12-19T10:49:32+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "TALPGCcZx3w",
+          "title": "T'choupi et ses amis préparent les cadeaux de Noël 🎁 - Compilation T'choupi et ses amis",
+          "publishedAt": "2026-12-18T15:00:07+00:00",
+          "url": "https://www.youtube.com/watch?v=TALPGCcZx3w",
+          "thumbnail": "https://i1.ytimg.com/vi/TALPGCcZx3w/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "4_ZFp1EtGIc",
           "title": "T'choupi et le spectacle de la classe - Une répétition pleine de surprises ! 🎭 #tchoupi #shorts",
@@ -163,17 +174,6 @@
           "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
-        },
-        {
-          "id": "cZVrenrxDzE",
-          "title": "En selle T’choupi ! 🐎 #tchoupi #cheval #équitation #cartoon",
-          "publishedAt": "2026-12-01T15:00:31+00:00",
-          "url": "https://www.youtube.com/shorts/cZVrenrxDzE",
-          "thumbnail": "https://i4.ytimg.com/vi/cZVrenrxDzE/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
         }
       ]
     },
@@ -185,6 +185,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "sI_6MLVfb_A",
+          "title": "🎁 Super compilation de Noël de PETIT OURS BRUN 🎄✨ | Dessin animé pour enfant",
+          "publishedAt": "2026-12-19T09:00:06+00:00",
+          "url": "https://www.youtube.com/watch?v=sI_6MLVfb_A",
+          "thumbnail": "https://i4.ytimg.com/vi/sI_6MLVfb_A/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "PMcTh0DMqb8",
           "title": "🎄 Petit Ours Brun fête Noël avec sa famille ! ❤️ | Dessin animé pour enfant",
@@ -334,17 +345,6 @@
           "publishedAt": "2026-09-25T08:00:15+00:00",
           "url": "https://www.youtube.com/shorts/jG_a55NwdNc",
           "thumbnail": "https://i3.ytimg.com/vi/jG_a55NwdNc/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "NjNNzzTRwcc",
-          "title": "⛄ Petit Ours brun habille le bonhomme de neige ⛄ #shorts #PetitOursBrun #dessinanime",
-          "publishedAt": "2026-09-20T08:00:06+00:00",
-          "url": "https://www.youtube.com/shorts/NjNNzzTRwcc",
-          "thumbnail": "https://i3.ytimg.com/vi/NjNNzzTRwcc/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": true,
           "likelyLong": false,
@@ -536,6 +536,17 @@
       "error": null,
       "videos": [
         {
+          "id": "GF_01Si1Gec",
+          "title": "Muffin déballe ses cadeaux devant la caméra ! 💜 🎁 🎄| Bluey Français Chaîne Officielle",
+          "publishedAt": "2026-12-18T17:00:25+00:00",
+          "url": "https://www.youtube.com/watch?v=GF_01Si1Gec",
+          "thumbnail": "https://i4.ytimg.com/vi/GF_01Si1Gec/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "Zs5RtvNWh9s",
           "title": "Épisode complet 😌 | La famille Heeler part à la plage ! 🏝️ | Bluey Français Chaîne Officielle",
           "publishedAt": "2026-12-15T17:00:20+00:00",
@@ -688,17 +699,6 @@
           "likelyShort": false,
           "likelyLong": true,
           "likelyLive": false
-        },
-        {
-          "id": "v8GWXEkdn7A",
-          "title": "Bluey et Bingo jouent au « ballon de yoga »!﻿😄🎾 | Bluey Français Chaîne Officielle",
-          "publishedAt": "2026-11-08T15:00:08+00:00",
-          "url": "https://www.youtube.com/watch?v=v8GWXEkdn7A",
-          "thumbnail": "https://i3.ytimg.com/vi/v8GWXEkdn7A/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
         }
       ]
     },
@@ -710,6 +710,50 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "G4-gZA6WEY0",
+          "title": "À demain, mon petit lapin 🌙 | Berceuse pour enfants | Chanson pour dormir avec Simon",
+          "publishedAt": "2026-12-19T08:00:30+00:00",
+          "url": "https://www.youtube.com/watch?v=G4-gZA6WEY0",
+          "thumbnail": "https://i4.ytimg.com/vi/G4-gZA6WEY0/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
+          "id": "j_qnm9yzZJQ",
+          "title": "J’ai gagné, j’ai gagné ! 🏆 | Simon #shorts",
+          "publishedAt": "2026-12-18T15:00:35+00:00",
+          "url": "https://www.youtube.com/shorts/j_qnm9yzZJQ",
+          "thumbnail": "https://i3.ytimg.com/vi/j_qnm9yzZJQ/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
+          "id": "l2tEbU72SpA",
+          "title": "Ça va faire mal le dentiste ? | Simon | Épisodes Complets | 45m | S1+2+3+4 | Dessin animé",
+          "publishedAt": "2026-12-18T15:00:14+00:00",
+          "url": "https://www.youtube.com/watch?v=l2tEbU72SpA",
+          "thumbnail": "https://i1.ytimg.com/vi/l2tEbU72SpA/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
+          "id": "0FapCZ7ktu0",
+          "title": "Regarde Maman, j’y arrive ! 🛼 | Simon #shorts",
+          "publishedAt": "2026-12-18T15:00:04+00:00",
+          "url": "https://www.youtube.com/shorts/0FapCZ7ktu0",
+          "thumbnail": "https://i1.ytimg.com/vi/0FapCZ7ktu0/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "BFSCH_hC7JY",
           "title": "C'est le meilleur Noël ! 🎄 Simon | Épisodes Complets | 30m | S3 | Dessin animé",
@@ -830,50 +874,6 @@
           "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
-        },
-        {
-          "id": "rRiHCEwWPyY",
-          "title": "Pourquoi les étoiles pleurent ? ⭐ Simon | Épisodes Complets | 45m | S4+5 | Dessin animé",
-          "publishedAt": "2026-12-04T15:00:19+00:00",
-          "url": "https://www.youtube.com/watch?v=rRiHCEwWPyY",
-          "thumbnail": "https://i3.ytimg.com/vi/rRiHCEwWPyY/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "mR5oR8PbdF4",
-          "title": "✨ Simon Superlapin vous donne rendez-vous à Paris ! 💛 #shorts",
-          "publishedAt": "2026-12-03T16:30:17+00:00",
-          "url": "https://www.youtube.com/shorts/mR5oR8PbdF4",
-          "thumbnail": "https://i2.ytimg.com/vi/mR5oR8PbdF4/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "AHMYDnmkJnY",
-          "title": "Vive les jeux à la plage ! 🏖️ Simon | Épisodes Complets | 30m | S3 | Dessin animé",
-          "publishedAt": "2026-12-02T16:30:04+00:00",
-          "url": "https://www.youtube.com/watch?v=AHMYDnmkJnY",
-          "thumbnail": "https://i2.ytimg.com/vi/AHMYDnmkJnY/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "CLORp69gmJ8",
-          "title": "C'est bientôt noël | Simon | Épisode Complet S3 | Dessin animé pour enfants",
-          "publishedAt": "2026-12-01T15:00:21+00:00",
-          "url": "https://www.youtube.com/watch?v=CLORp69gmJ8",
-          "thumbnail": "https://i4.ytimg.com/vi/CLORp69gmJ8/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
         }
       ]
     },
@@ -885,6 +885,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "gQo5btpJnI8",
+          "title": "Bing Français Épisodes Complets | 10x Épisodes | Bing Français",
+          "publishedAt": "2026-12-19T09:00:34+00:00",
+          "url": "https://www.youtube.com/watch?v=gQo5btpJnI8",
+          "thumbnail": "https://i4.ytimg.com/vi/gQo5btpJnI8/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "ZmuN0rvqw4Q",
           "title": "Bouh!, Les bottes à grelot et encore un peu | Bing Français",
@@ -1037,17 +1048,6 @@
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "WVbdNCXPCfQ",
-          "title": "Bing se prépare à aller chez Sula ! | Bing Français",
-          "publishedAt": "2026-10-28T16:00:28+00:00",
-          "url": "https://www.youtube.com/watch?v=WVbdNCXPCfQ",
-          "thumbnail": "https://i4.ytimg.com/vi/WVbdNCXPCfQ/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
           "likelyLive": false
         }
       ]
@@ -1420,6 +1420,17 @@
       "error": null,
       "videos": [
         {
+          "id": "RVvVGnqW7JQ",
+          "title": "3 CONTES DE NOEL: La Fabrique de Jouets + Petit Bonhomme de Neige + Marchande d'Allumettes",
+          "publishedAt": "2026-12-18T19:10:52+00:00",
+          "url": "https://www.youtube.com/watch?v=RVvVGnqW7JQ",
+          "thumbnail": "https://i3.ytimg.com/vi/RVvVGnqW7JQ/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "ah6NwLtBzAs",
           "title": "Le Petit Bonhomme en Pain d'épices | Conte | Dessin Animé",
           "publishedAt": "2026-12-17T16:15:39+00:00",
@@ -1570,17 +1581,6 @@
           "thumbnail": "https://i4.ytimg.com/vi/swq5DN1I3Tc/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "9LUF770d3A8",
-          "title": "2 CONTES 3D | Hansel et Gretel + La Belle et la Bête | Dessins Animés pour Enfants",
-          "publishedAt": "2026-11-20T15:00:45+00:00",
-          "url": "https://www.youtube.com/watch?v=9LUF770d3A8",
-          "thumbnail": "https://i2.ytimg.com/vi/9LUF770d3A8/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
         }
