@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T10:53:26+00:00",
+  "generatedAt": "2026-12-21T13:04:54+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "jhcEyoeVTpo",
+          "title": "🚲 T'choupi à l'école - Le Vélo Rouge Tout Neuf (EP.05) - Épisode éducatif pour enfants",
+          "publishedAt": "2026-12-20T15:00:14+00:00",
+          "url": "https://www.youtube.com/watch?v=jhcEyoeVTpo",
+          "thumbnail": "https://i3.ytimg.com/vi/jhcEyoeVTpo/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "24QnsMVg6xw",
           "title": "🎵 T'choupi et le chef d'orchestre improvisé ! 🎵 #tchoupi #shorts",
@@ -162,17 +173,6 @@
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "YRcSS8OCaPo",
-          "title": "Le sirop magique pour aller mieux ! 🍯💊#tchoupi #cartoon #shorts",
-          "publishedAt": "2026-12-03T15:00:12+00:00",
-          "url": "https://www.youtube.com/shorts/YRcSS8OCaPo",
-          "thumbnail": "https://i2.ytimg.com/vi/YRcSS8OCaPo/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
           "likelyLive": false
         }
       ]
@@ -394,17 +394,6 @@
           "likelyLive": false
         },
         {
-          "id": "g8F8WxjCyvE",
-          "title": "🔴 L'Âne Trotro EN DIRECT ! ⭐️ Épisodes complets",
-          "publishedAt": "2026-12-14T14:18:54+00:00",
-          "url": "https://www.youtube.com/watch?v=g8F8WxjCyvE",
-          "thumbnail": "https://i4.ytimg.com/vi/g8F8WxjCyvE/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": true
-        },
-        {
           "id": "bGbk0QSADBg",
           "title": "🎉 MÉGA COMPILATION DE 2 HEURES DE TROTRO !",
           "publishedAt": "2026-12-13T09:00:37+00:00",
@@ -520,6 +509,17 @@
           "publishedAt": "2026-11-18T09:00:05+00:00",
           "url": "https://www.youtube.com/watch?v=N5Xz5VWIlzg",
           "thumbnail": "https://i3.ytimg.com/vi/N5Xz5VWIlzg/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
+          "id": "yWTbZdJtjQQ",
+          "title": "🩵 Trotro ne veut plus quitter son lit ! 😂 I Compilation pour enfant I 30 minutes",
+          "publishedAt": "2026-11-15T09:00:13+00:00",
+          "url": "https://www.youtube.com/watch?v=yWTbZdJtjQQ",
+          "thumbnail": "https://i2.ytimg.com/vi/yWTbZdJtjQQ/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
@@ -711,6 +711,17 @@
       "error": null,
       "videos": [
         {
+          "id": "0kDwWz4WxaI",
+          "title": "J’ai des nouveaux copains ! | Simon | Épisodes Complets | 30m | S3 | Dessin animé",
+          "publishedAt": "2026-12-20T15:00:18+00:00",
+          "url": "https://www.youtube.com/watch?v=0kDwWz4WxaI",
+          "thumbnail": "https://i1.ytimg.com/vi/0kDwWz4WxaI/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "G4-gZA6WEY0",
           "title": "À demain, mon petit lapin 🌙 | Berceuse pour enfants | Chanson pour dormir avec Simon",
           "publishedAt": "2026-12-19T08:00:30+00:00",
@@ -861,17 +872,6 @@
           "thumbnail": "https://i3.ytimg.com/vi/ZoN_c5ohmpM/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "bw-ySIjCXcs",
-          "title": "On a retrouvé Elvis ! 🐶 | Simon #shorts",
-          "publishedAt": "2026-12-04T15:00:37+00:00",
-          "url": "https://www.youtube.com/shorts/bw-ySIjCXcs",
-          "thumbnail": "https://i3.ytimg.com/vi/bw-ySIjCXcs/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
@@ -1420,6 +1420,28 @@
       "error": null,
       "videos": [
         {
+          "id": "QUFZb1Z5ugI",
+          "title": "Le Petit Bonhomme en Pain d'épices | Conte | Dessin Animé",
+          "publishedAt": "2026-12-20T16:30:25+00:00",
+          "url": "https://www.youtube.com/shorts/QUFZb1Z5ugI",
+          "thumbnail": "https://i2.ytimg.com/vi/QUFZb1Z5ugI/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
+          "id": "dLtWsXOFEdQ",
+          "title": "Vive le Vent | Comptine de Noël",
+          "publishedAt": "2026-12-20T15:00:35+00:00",
+          "url": "https://www.youtube.com/watch?v=dLtWsXOFEdQ",
+          "thumbnail": "https://i1.ytimg.com/vi/dLtWsXOFEdQ/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "5f4myylzNk0",
           "title": "Le Petit Bonhomme en Pain d'épices | Conte | Dessin Animé",
           "publishedAt": "2026-12-19T16:00:00+00:00",
@@ -1559,28 +1581,6 @@
           "thumbnail": "https://i2.ytimg.com/vi/qWCzDPpAx2s/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "tImpDNZZS3w",
-          "title": "Cours vite aux Toilettes, lave tes mains et va jouer ! 💧",
-          "publishedAt": "2026-11-25T15:00:37+00:00",
-          "url": "https://www.youtube.com/shorts/tImpDNZZS3w",
-          "thumbnail": "https://i1.ytimg.com/vi/tImpDNZZS3w/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "lEGNBbNjTrI",
-          "title": "Heidi la Petite Fille des Montagnes | Conte 3D | Dessin Animé avec  @lesptitszamis ​",
-          "publishedAt": "2026-11-24T16:00:31+00:00",
-          "url": "https://www.youtube.com/shorts/lEGNBbNjTrI",
-          "thumbnail": "https://i1.ytimg.com/vi/lEGNBbNjTrI/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
