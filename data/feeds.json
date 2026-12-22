@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T13:04:54+00:00",
+  "generatedAt": "2026-12-22T12:45:17+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -711,6 +711,17 @@
       "error": null,
       "videos": [
         {
+          "id": "E4_3zZgkQ9w",
+          "title": "🔴 Petites bêtises et grandes aventures avec Simon et Gaspard ! Live | Episodes entiers",
+          "publishedAt": "2026-12-22T09:23:15+00:00",
+          "url": "https://www.youtube.com/watch?v=E4_3zZgkQ9w",
+          "thumbnail": "https://i2.ytimg.com/vi/E4_3zZgkQ9w/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": true
+        },
+        {
           "id": "0kDwWz4WxaI",
           "title": "J’ai des nouveaux copains ! | Simon | Épisodes Complets | 30m | S3 | Dessin animé",
           "publishedAt": "2026-12-20T15:00:18+00:00",
@@ -862,17 +873,6 @@
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "ZoN_c5ohmpM",
-          "title": "La perle de la sirène | Simon | Épisode Complet S5 | Dessin animé pour enfants",
-          "publishedAt": "2026-12-05T07:00:40+00:00",
-          "url": "https://www.youtube.com/watch?v=ZoN_c5ohmpM",
-          "thumbnail": "https://i3.ytimg.com/vi/ZoN_c5ohmpM/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
           "likelyLive": false
         }
       ]
@@ -1420,6 +1420,17 @@
       "error": null,
       "videos": [
         {
+          "id": "wGkk0TpQBQM",
+          "title": "Vive le Vent | Comptine de Noël",
+          "publishedAt": "2026-12-21T13:30:07+00:00",
+          "url": "https://www.youtube.com/shorts/wGkk0TpQBQM",
+          "thumbnail": "https://i4.ytimg.com/vi/wGkk0TpQBQM/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "QUFZb1Z5ugI",
           "title": "Le Petit Bonhomme en Pain d'épices | Conte | Dessin Animé",
           "publishedAt": "2026-12-20T16:30:25+00:00",
@@ -1570,17 +1581,6 @@
           "thumbnail": "https://i1.ytimg.com/vi/hDypuJjY2MU/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "qWCzDPpAx2s",
-          "title": "Le Cordonnier et les Elfes ✨ | Conte pour enfants | Animation et Personnages Réels",
-          "publishedAt": "2026-11-27T15:00:21+00:00",
-          "url": "https://www.youtube.com/watch?v=qWCzDPpAx2s",
-          "thumbnail": "https://i2.ytimg.com/vi/qWCzDPpAx2s/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
           "likelyLong": false,
           "likelyLive": false
         }
