@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T12:45:17+00:00",
+  "generatedAt": "2026-12-23T12:23:28+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "hWGfZsceKoo",
+          "title": "T'choupi et la sonnerie du matin - Un petit héros courageux ! 🔔 #tchoupi #shorts",
+          "publishedAt": "2026-12-22T15:00:36+00:00",
+          "url": "https://www.youtube.com/shorts/hWGfZsceKoo",
+          "thumbnail": "https://i1.ytimg.com/vi/hWGfZsceKoo/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "jhcEyoeVTpo",
           "title": "🚲 T'choupi à l'école - Le Vélo Rouge Tout Neuf (EP.05) - Épisode éducatif pour enfants",
@@ -162,17 +173,6 @@
           "durationSeconds": null,
           "likelyShort": true,
           "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "FRTbe_S2jjk",
-          "title": "Prends soin de toi, T'choupi 🥹🩹 | Compilation T'choupi à l'école",
-          "publishedAt": "2026-12-04T15:00:14+00:00",
-          "url": "https://www.youtube.com/watch?v=FRTbe_S2jjk",
-          "thumbnail": "https://i3.ytimg.com/vi/FRTbe_S2jjk/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
           "likelyLive": false
         }
       ]
@@ -361,6 +361,17 @@
       "error": null,
       "videos": [
         {
+          "id": "Qr_Ufj6wzJw",
+          "title": "2 heures d'épisodes complets de TROTRO ! ⭐️",
+          "publishedAt": "2026-12-23T09:00:15+00:00",
+          "url": "https://www.youtube.com/watch?v=Qr_Ufj6wzJw",
+          "thumbnail": "https://i2.ytimg.com/vi/Qr_Ufj6wzJw/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "Eq2HhwXHkeo",
           "title": "Trotro et la tortue 🐢💚 I Compilation pour enfant I 30 minutes",
           "publishedAt": "2026-12-20T09:00:08+00:00",
@@ -513,17 +524,6 @@
           "likelyShort": false,
           "likelyLong": true,
           "likelyLive": false
-        },
-        {
-          "id": "yWTbZdJtjQQ",
-          "title": "🩵 Trotro ne veut plus quitter son lit ! 😂 I Compilation pour enfant I 30 minutes",
-          "publishedAt": "2026-11-15T09:00:13+00:00",
-          "url": "https://www.youtube.com/watch?v=yWTbZdJtjQQ",
-          "thumbnail": "https://i2.ytimg.com/vi/yWTbZdJtjQQ/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
         }
       ]
     },
@@ -535,6 +535,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "L-KLPlvqgbo",
+          "title": "2 HEURES🎄| Bluey fait semblant d'être Verandah Santa ! 😆 🎅 | Bluey Français Chaîne Officielle",
+          "publishedAt": "2026-12-22T17:00:36+00:00",
+          "url": "https://www.youtube.com/watch?v=L-KLPlvqgbo",
+          "thumbnail": "https://i1.ytimg.com/vi/L-KLPlvqgbo/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "aqu6-dA2cr8",
           "title": "EN DIRECT🔴 : Bluey et Bingo font de l'exercice avec papa!﻿ 💙 🏃 | Bluey Français Chaîne Officielle",
@@ -688,17 +699,6 @@
           "likelyShort": false,
           "likelyLong": true,
           "likelyLive": false
-        },
-        {
-          "id": "24BJRGrh4Bg",
-          "title": "1 HEURE de fun des fêtes🎄| M. Monkeyjocks vole tous les jouets!🧸🎁| Bluey Français Chaîne Officielle",
-          "publishedAt": "2026-11-13T16:00:13+00:00",
-          "url": "https://www.youtube.com/watch?v=24BJRGrh4Bg",
-          "thumbnail": "https://i3.ytimg.com/vi/24BJRGrh4Bg/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
         }
       ]
     },
@@ -710,6 +710,28 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "485fqNaiqDU",
+          "title": "Un super-héros sans doudou ? | Simon | Épisodes Complets | 1h | S1 | Dessin animé",
+          "publishedAt": "2026-12-23T08:00:08+00:00",
+          "url": "https://www.youtube.com/watch?v=485fqNaiqDU",
+          "thumbnail": "https://i1.ytimg.com/vi/485fqNaiqDU/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
+          "id": "gS53lOaSlh0",
+          "title": "Je reviens tout de suite | Simon | Épisode Complet S3 | Dessin animé pour enfants",
+          "publishedAt": "2026-12-22T15:00:22+00:00",
+          "url": "https://www.youtube.com/watch?v=gS53lOaSlh0",
+          "thumbnail": "https://i4.ytimg.com/vi/gS53lOaSlh0/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "E4_3zZgkQ9w",
           "title": "🔴 Petites bêtises et grandes aventures avec Simon et Gaspard ! Live | Episodes entiers",
@@ -848,28 +870,6 @@
           "publishedAt": "2026-12-09T08:00:29+00:00",
           "url": "https://www.youtube.com/watch?v=lR-9larTb5g",
           "thumbnail": "https://i1.ytimg.com/vi/lR-9larTb5g/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "DyJpJS4Tvwg",
-          "title": "Chut, il faut faire dodo | Simon | Épisode Complet S3 | Dessin animé pour enfants",
-          "publishedAt": "2026-12-08T15:00:34+00:00",
-          "url": "https://www.youtube.com/watch?v=DyJpJS4Tvwg",
-          "thumbnail": "https://i1.ytimg.com/vi/DyJpJS4Tvwg/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "0pSTlRXmmE0",
-          "title": "J’ai trouvé une locomotive ! 🚂 Simon | Épisodes Complets | 30m | S3 | Dessin animé",
-          "publishedAt": "2026-12-06T08:00:14+00:00",
-          "url": "https://www.youtube.com/watch?v=0pSTlRXmmE0",
-          "thumbnail": "https://i1.ytimg.com/vi/0pSTlRXmmE0/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
@@ -1420,6 +1420,28 @@
       "error": null,
       "videos": [
         {
+          "id": "Pk_1Zo-Y-qI",
+          "title": "Vive le Vent | Comptine de Noël",
+          "publishedAt": "2026-12-22T14:00:37+00:00",
+          "url": "https://www.youtube.com/shorts/Pk_1Zo-Y-qI",
+          "thumbnail": "https://i1.ytimg.com/vi/Pk_1Zo-Y-qI/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
+          "id": "-A4CdSIA4F0",
+          "title": "Vive le Vent | Comptine de Noël avec Cendrillon, Blanche Neige, Petit Chaperon Rouge",
+          "publishedAt": "2026-12-22T14:00:05+00:00",
+          "url": "https://www.youtube.com/watch?v=-A4CdSIA4F0",
+          "thumbnail": "https://i2.ytimg.com/vi/-A4CdSIA4F0/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "wGkk0TpQBQM",
           "title": "Vive le Vent | Comptine de Noël",
           "publishedAt": "2026-12-21T13:30:07+00:00",
@@ -1557,28 +1579,6 @@
           "publishedAt": "2026-12-03T15:00:32+00:00",
           "url": "https://www.youtube.com/shorts/o8K8BO5omFc",
           "thumbnail": "https://i4.ytimg.com/vi/o8K8BO5omFc/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "qbQn9AW-xbc",
-          "title": "Heidi la Petite Fille des Montagnes | Conte 3D | Dessin Animé avec  @lesptitszamis ​",
-          "publishedAt": "2026-12-01T15:00:28+00:00",
-          "url": "https://www.youtube.com/shorts/qbQn9AW-xbc",
-          "thumbnail": "https://i2.ytimg.com/vi/qbQn9AW-xbc/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "hDypuJjY2MU",
-          "title": "Heidi la Petite Fille des Montagnes | Conte 3D | Dessin Animé avec  @lesptitszamis ​",
-          "publishedAt": "2026-11-28T15:00:09+00:00",
-          "url": "https://www.youtube.com/shorts/hDypuJjY2MU",
-          "thumbnail": "https://i1.ytimg.com/vi/hDypuJjY2MU/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": true,
           "likelyLong": false,
