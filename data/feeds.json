@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T12:23:28+00:00",
+  "generatedAt": "2026-12-24T12:32:53+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "wp7eD73-Xhs",
+          "title": "T'choupi et ses amis 🎠 Le Poney en Panne (EP.02)",
+          "publishedAt": "2026-12-23T15:00:40+00:00",
+          "url": "https://www.youtube.com/watch?v=wp7eD73-Xhs",
+          "thumbnail": "https://i4.ytimg.com/vi/wp7eD73-Xhs/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "hWGfZsceKoo",
           "title": "T'choupi et la sonnerie du matin - Un petit héros courageux ! 🔔 #tchoupi #shorts",
@@ -161,17 +172,6 @@
           "thumbnail": "https://i3.ytimg.com/vi/npBmkVfeBGs/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "d6_7onjkl8M",
-          "title": "Atelier Pâtisserie : Un Délicieux Gâteau au Chocolat pour le Week-End ! 🍫🍰",
-          "publishedAt": "2026-12-05T15:00:26+00:00",
-          "url": "https://www.youtube.com/shorts/d6_7onjkl8M",
-          "thumbnail": "https://i1.ytimg.com/vi/d6_7onjkl8M/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
@@ -886,6 +886,17 @@
       "error": null,
       "videos": [
         {
+          "id": "fElA5U_yNkY",
+          "title": "Le Cadeau, Le grand méchant loup et encore un peu | Bing Français",
+          "publishedAt": "2026-12-23T16:00:02+00:00",
+          "url": "https://www.youtube.com/watch?v=fElA5U_yNkY",
+          "thumbnail": "https://i3.ytimg.com/vi/fElA5U_yNkY/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "gQo5btpJnI8",
           "title": "Bing Français Épisodes Complets | 10x Épisodes | Bing Français",
           "publishedAt": "2026-12-19T09:00:34+00:00",
@@ -1037,17 +1048,6 @@
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "KE5gz8ZO9J4",
-          "title": "Bing Français Épisodes Complets | 5x Épisodes | Bing Français",
-          "publishedAt": "2026-10-31T09:00:24+00:00",
-          "url": "https://www.youtube.com/watch?v=KE5gz8ZO9J4",
-          "thumbnail": "https://i4.ytimg.com/vi/KE5gz8ZO9J4/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
           "likelyLive": false
         }
       ]
@@ -1420,6 +1420,17 @@
       "error": null,
       "videos": [
         {
+          "id": "l1niBitYufM",
+          "title": "Vive le Vent | Comptine de Noël",
+          "publishedAt": "2026-12-23T13:00:19+00:00",
+          "url": "https://www.youtube.com/shorts/l1niBitYufM",
+          "thumbnail": "https://i1.ytimg.com/vi/l1niBitYufM/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": true,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "Pk_1Zo-Y-qI",
           "title": "Vive le Vent | Comptine de Noël",
           "publishedAt": "2026-12-22T14:00:37+00:00",
@@ -1570,17 +1581,6 @@
           "thumbnail": "https://i2.ytimg.com/vi/Uqb9EFn_hCY/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "o8K8BO5omFc",
-          "title": "Heidi la Petite Fille des Montagnes | Conte 3D | Dessin Animé avec  @lesptitszamis ​",
-          "publishedAt": "2026-12-03T15:00:32+00:00",
-          "url": "https://www.youtube.com/shorts/o8K8BO5omFc",
-          "thumbnail": "https://i4.ytimg.com/vi/o8K8BO5omFc/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
         }
