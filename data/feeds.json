@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T12:32:53+00:00",
+  "generatedAt": "2026-12-25T12:18:21+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -361,6 +361,17 @@
       "error": null,
       "videos": [
         {
+          "id": "BlfspfVrp4o",
+          "title": "Trotro prends un goûter en plein air ☀️ I Compilation pour enfant I 30 minutes",
+          "publishedAt": "2026-12-25T09:00:35+00:00",
+          "url": "https://www.youtube.com/watch?v=BlfspfVrp4o",
+          "thumbnail": "https://i3.ytimg.com/vi/BlfspfVrp4o/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "Qr_Ufj6wzJw",
           "title": "2 heures d'épisodes complets de TROTRO ! ⭐️",
           "publishedAt": "2026-12-23T09:00:15+00:00",
@@ -509,17 +520,6 @@
           "publishedAt": "2026-11-20T09:00:39+00:00",
           "url": "https://www.youtube.com/watch?v=jnejuEez_W0",
           "thumbnail": "https://i3.ytimg.com/vi/jnejuEez_W0/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "N5Xz5VWIlzg",
-          "title": "☺️ Trotro reçoit un compliment et devient timide 💕 I Compilation toute douce",
-          "publishedAt": "2026-11-18T09:00:05+00:00",
-          "url": "https://www.youtube.com/watch?v=N5Xz5VWIlzg",
-          "thumbnail": "https://i3.ytimg.com/vi/N5Xz5VWIlzg/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
