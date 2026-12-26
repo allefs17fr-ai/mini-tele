@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T12:18:21+00:00",
+  "generatedAt": "2026-12-26T11:43:59+00:00",
   "channels": [
     {
       "channelId": "UC5hqGTWVyQQSpsh-5pyFo8Q",
@@ -10,6 +10,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "7iaR63QOmIM",
+          "title": "🎅 Joyeux Noël avec T'choupi ! 1H de dessins animés pour un Noël magique ! 🎁✨",
+          "publishedAt": "2026-12-25T15:00:29+00:00",
+          "url": "https://www.youtube.com/watch?v=7iaR63QOmIM",
+          "thumbnail": "https://i4.ytimg.com/vi/7iaR63QOmIM/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "wp7eD73-Xhs",
           "title": "T'choupi et ses amis 🎠 Le Poney en Panne (EP.02)",
@@ -163,17 +174,6 @@
           "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
-        },
-        {
-          "id": "npBmkVfeBGs",
-          "title": "T'Choupi et Doudou 🐘 T'choupi au zoo (EP. 33)",
-          "publishedAt": "2026-12-06T09:00:26+00:00",
-          "url": "https://www.youtube.com/watch?v=npBmkVfeBGs",
-          "thumbnail": "https://i3.ytimg.com/vi/npBmkVfeBGs/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
         }
       ]
     },
@@ -185,6 +185,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "7xDKk0lR3UU",
+          "title": "Le dessin de Petit Ours Brun s'envole ! 😲 | Dessin animé pour enfant",
+          "publishedAt": "2026-12-26T09:00:39+00:00",
+          "url": "https://www.youtube.com/watch?v=7xDKk0lR3UU",
+          "thumbnail": "https://i4.ytimg.com/vi/7xDKk0lR3UU/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
         {
           "id": "sI_6MLVfb_A",
           "title": "🎁 Super compilation de Noël de PETIT OURS BRUN 🎄✨ | Dessin animé pour enfant",
@@ -337,17 +348,6 @@
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "jG_a55NwdNc",
-          "title": "😃 Premier jour d'école 😃 #shorts #PetitOursBrun #dessinanime",
-          "publishedAt": "2026-09-25T08:00:15+00:00",
-          "url": "https://www.youtube.com/shorts/jG_a55NwdNc",
-          "thumbnail": "https://i3.ytimg.com/vi/jG_a55NwdNc/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": true,
-          "likelyLong": false,
           "likelyLive": false
         }
       ]
@@ -536,6 +536,17 @@
       "error": null,
       "videos": [
         {
+          "id": "4DgkN28gggY",
+          "title": "2 HEURES! 🎅 | Les fêtes de Noël avec Bluey ! 🎄 | Bluey Français Chaîne Officielle",
+          "publishedAt": "2026-12-25T17:00:11+00:00",
+          "url": "https://www.youtube.com/watch?v=4DgkN28gggY",
+          "thumbnail": "https://i1.ytimg.com/vi/4DgkN28gggY/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
           "id": "L-KLPlvqgbo",
           "title": "2 HEURES🎄| Bluey fait semblant d'être Verandah Santa ! 😆 🎅 | Bluey Français Chaîne Officielle",
           "publishedAt": "2026-12-22T17:00:36+00:00",
@@ -688,17 +699,6 @@
           "likelyShort": false,
           "likelyLong": false,
           "likelyLive": true
-        },
-        {
-          "id": "rl1alZkX_os",
-          "title": "2 HEURES🎄 | Déjeuner de Noël avec Bluey et la famille Heeler! 🎅🍽️ | Bluey Français Chaîne Officielle",
-          "publishedAt": "2026-11-20T16:00:04+00:00",
-          "url": "https://www.youtube.com/watch?v=rl1alZkX_os",
-          "thumbnail": "https://i3.ytimg.com/vi/rl1alZkX_os/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
         }
       ]
     },
@@ -710,6 +710,28 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "MTeaNMb6u6M",
+          "title": "Vite, il faut éteindre le feu ! 💦 Simon | Épisodes Complets | 30m | S5 | Dessin animé",
+          "publishedAt": "2026-12-26T08:00:06+00:00",
+          "url": "https://www.youtube.com/watch?v=MTeaNMb6u6M",
+          "thumbnail": "https://i2.ytimg.com/vi/MTeaNMb6u6M/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
+        {
+          "id": "ge1vATFfUn4",
+          "title": "Coco dit « caca boudin » ! 😂 Simon | Épisodes Complets | 30m | S3 | Dessin animé",
+          "publishedAt": "2026-12-25T15:00:39+00:00",
+          "url": "https://www.youtube.com/watch?v=ge1vATFfUn4",
+          "thumbnail": "https://i4.ytimg.com/vi/ge1vATFfUn4/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "485fqNaiqDU",
           "title": "Un super-héros sans doudou ? | Simon | Épisodes Complets | 1h | S1 | Dessin animé",
@@ -852,28 +874,6 @@
           "likelyShort": true,
           "likelyLong": false,
           "likelyLive": false
-        },
-        {
-          "id": "_SFyr-RIyvA",
-          "title": "J’arrive pas à dormir ! 😴 Simon | Épisodes Complets | 30m | S3 | Dessin animé",
-          "publishedAt": "2026-12-11T15:00:04+00:00",
-          "url": "https://www.youtube.com/watch?v=_SFyr-RIyvA",
-          "thumbnail": "https://i4.ytimg.com/vi/_SFyr-RIyvA/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "lR-9larTb5g",
-          "title": "On a perdu la clé ! 🔑 Simon | Épisodes Complets | 45m | S4+5 | Dessin animé",
-          "publishedAt": "2026-12-09T08:00:29+00:00",
-          "url": "https://www.youtube.com/watch?v=lR-9larTb5g",
-          "thumbnail": "https://i1.ytimg.com/vi/lR-9larTb5g/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": true,
-          "likelyLive": false
         }
       ]
     },
@@ -885,6 +885,17 @@
       "ok": true,
       "error": null,
       "videos": [
+        {
+          "id": "x1iX8cYpTb4",
+          "title": "Bing Français Épisodes Complets | 5x Épisodes | Bing Français",
+          "publishedAt": "2026-12-26T09:00:16+00:00",
+          "url": "https://www.youtube.com/watch?v=x1iX8cYpTb4",
+          "thumbnail": "https://i1.ytimg.com/vi/x1iX8cYpTb4/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": true,
+          "likelyLive": false
+        },
         {
           "id": "fElA5U_yNkY",
           "title": "Le Cadeau, Le grand méchant loup et encore un peu | Bing Français",
@@ -1037,17 +1048,6 @@
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": true,
-          "likelyLive": false
-        },
-        {
-          "id": "lmtrNeSCg38",
-          "title": "C'est l'heure du goûter ! | Bing Français",
-          "publishedAt": "2026-11-04T16:00:07+00:00",
-          "url": "https://www.youtube.com/watch?v=lmtrNeSCg38",
-          "thumbnail": "https://i1.ytimg.com/vi/lmtrNeSCg38/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
           "likelyLive": false
         }
       ]
@@ -1420,6 +1420,17 @@
       "error": null,
       "videos": [
         {
+          "id": "sOKwKid_wLg",
+          "title": "2 Contes Féeriques ✨ | Les Chaussons Rouges et les Douze Princesses Dansantes | Dessin Animé",
+          "publishedAt": "2026-12-25T14:00:01+00:00",
+          "url": "https://www.youtube.com/watch?v=sOKwKid_wLg",
+          "thumbnail": "https://i4.ytimg.com/vi/sOKwKid_wLg/hqdefault.jpg",
+          "durationSeconds": null,
+          "likelyShort": false,
+          "likelyLong": false,
+          "likelyLive": false
+        },
+        {
           "id": "l1niBitYufM",
           "title": "Vive le Vent | Comptine de Noël",
           "publishedAt": "2026-12-23T13:00:19+00:00",
@@ -1568,17 +1579,6 @@
           "publishedAt": "2026-12-12T16:48:44+00:00",
           "url": "https://www.youtube.com/watch?v=385MMSOKuW4",
           "thumbnail": "https://i4.ytimg.com/vi/385MMSOKuW4/hqdefault.jpg",
-          "durationSeconds": null,
-          "likelyShort": false,
-          "likelyLong": false,
-          "likelyLive": false
-        },
-        {
-          "id": "Uqb9EFn_hCY",
-          "title": "CENDRILLON 👑 | Conte de Fées pour Enfants | Animation avec Personnages Réels",
-          "publishedAt": "2026-12-04T19:04:32+00:00",
-          "url": "https://www.youtube.com/watch?v=Uqb9EFn_hCY",
-          "thumbnail": "https://i2.ytimg.com/vi/Uqb9EFn_hCY/hqdefault.jpg",
           "durationSeconds": null,
           "likelyShort": false,
           "likelyLong": false,
